@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Know Your Music — new look (mockup)</title>
+<style>
+  :root{
+    --stage:#07060b; --ink:#f6f3ff; --dim:#9a93b3; --line:rgba(255,255,255,.09);
+    --d60:#ff9f1c; --d70:#ff5d8f; --d80:#22d3ee; --d90:#a3e635; --d00:#c084fc; --d10:#fb7185;
+    --acc:var(--d90);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#020203;color:var(--ink);font-family:-apple-system,"SF Pro Display",system-ui,sans-serif;
+       -webkit-font-smoothing:antialiased;padding:28px 16px 60px}
+  header.page{max-width:1100px;margin:0 auto 26px}
+  header.page h1{font-size:26px;font-weight:800;letter-spacing:-.02em}
+  header.page p{color:var(--dim);font-size:15px;margin-top:6px;line-height:1.45}
+  .label{max-width:1100px;margin:34px auto 12px;font-size:13px;font-weight:800;letter-spacing:.14em;
+         text-transform:uppercase;color:var(--dim)}
+  .row{max-width:1100px;margin:0 auto;display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+
+  /* ---------- shared stage look ---------- */
+  .stage{position:relative;overflow:hidden;background:var(--stage)}
+  .stage::before{ /* spotlight */
+    content:"";position:absolute;inset:-20% -10% auto -10%;height:75%;
+    background:radial-gradient(ellipse 45% 70% at 50% 0%, color-mix(in srgb,var(--acc) 38%,transparent), transparent 70%);
+    pointer-events:none}
+  .stage::after{ /* floor haze */
+    content:"";position:absolute;inset:auto -10% -10% -10%;height:35%;
+    background:radial-gradient(ellipse 60% 60% at 50% 100%, color-mix(in srgb,var(--acc) 18%,transparent), transparent 70%);
+    pointer-events:none}
+  .stage > *{position:relative;z-index:1}
+  .kicker{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+  .eq{display:flex;align-items:flex-end;gap:4px;height:46px}
+  .eq i{display:block;width:6px;border-radius:3px;background:var(--acc);
+        box-shadow:0 0 12px color-mix(in srgb,var(--acc) 70%,transparent);animation:eq 1s ease-in-out infinite}
+  .eq i:nth-child(odd){animation-duration:.8s}.eq i:nth-child(3n){animation-duration:1.25s}
+  .eq i:nth-child(4n){animation-delay:-.4s}.eq i:nth-child(5n){animation-delay:-.7s}
+  @keyframes eq{0%,100%{height:18%}50%{height:100%}}
+  .bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+  .bar b{display:block;height:100%;width:38%;background:var(--acc);box-shadow:0 0 14px var(--acc)}
+
+  /* ---------- phone frame ---------- */
+  .phone{width:300px;height:650px;border-radius:44px;padding:10px;background:#1b1a20;
+         box-shadow:0 0 0 1px #2c2b33, 0 30px 60px rgba(0,0,0,.6)}
+  .phone .stage{width:100%;height:100%;border-radius:35px;padding:44px 18px 18px;display:flex;flex-direction:column}
+  .cap{text-align:center;color:var(--dim);font-size:13px;margin-top:10px}
+
+  /* phone home */
+  .brand{display:flex;align-items:center;justify-content:space-between}
+  .brand b{font-size:15px;font-weight:900;letter-spacing:.02em}
+  .brand b span{color:var(--acc)}
+  .gear{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--dim);font-size:14px}
+  .modes{display:flex;gap:6px;margin:16px 0 14px}
+  .modes span{flex:1;text-align:center;font-size:13px;font-weight:800;padding:9px 0;border-radius:12px;border:1px solid var(--line);color:var(--dim)}
+  .modes span.on{background:var(--ink);color:#000;border-color:var(--ink)}
+  .h2{font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1}
+  .sub{color:var(--dim);font-size:13px;margin:6px 0 14px}
+  .decades{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:1}
+  .dec{border-radius:16px;padding:12px;background:#111018;border:1px solid var(--line);position:relative;overflow:hidden}
+  .dec::before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,color-mix(in srgb,var(--c) 30%,transparent),transparent 60%)}
+  .dec b{position:relative;display:block;font-size:30px;font-weight:900;letter-spacing:-.04em;color:var(--c)}
+  .dec small{position:relative;font-size:11px;color:var(--dim);font-weight:600}
+  .ctas{display:flex;gap:8px;margin-top:12px}
+  .btn{flex:1;text-align:center;font-weight:900;font-size:14px;padding:13px 0;border-radius:14px}
+  .btn.main{background:var(--acc);color:#000;box-shadow:0 0 22px color-mix(in srgb,var(--acc) 50%,transparent)}
+  .btn.ghost{border:1px solid var(--line);color:var(--ink)}
+  .tabs{display:flex;justify-content:space-around;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:11px;color:var(--dim);font-weight:700}
+  .tabs .on{color:var(--acc)}
+
+  /* phone controller */
+  .ctl-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;color:var(--dim)}
+  .me{display:flex;align-items:center;gap:8px}
+  .dot{width:26px;height:26px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#000;font-weight:900;font-size:12px}
+  .ctl-q{margin:22px 0 6px;font-size:13px;color:var(--dim);text-align:center}
+  .ctl-eq{display:flex;justify-content:center;margin-bottom:16px}
+  .answers{display:flex;flex-direction:column;gap:9px;flex:1}
+  .ans{display:flex;align-items:center;gap:12px;border-radius:16px;padding:14px;background:#121119;border:1px solid var(--line);font-weight:800;font-size:16px}
+  .ans i{font-style:normal;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:14px;font-weight:900;color:#000;background:var(--k)}
+  .ans.picked{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc), 0 0 24px color-mix(in srgb,var(--acc) 40%,transparent)}
+  .ctl-foot{text-align:center;font-size:12px;color:var(--dim);margin-top:10px}
+
+  /* TV */
+  .tvwrap{width:100%;max-width:1000px}
+  .tv{aspect-ratio:16/9;border-radius:18px;padding:5px;background:#16151a;box-shadow:0 0 0 1px #2a2930,0 40px 80px rgba(0,0,0,.7)}
+  .tv .stage{width:100%;height:100%;border-radius:14px;padding:3.2% 4%;display:grid;
+             grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr auto;gap:2.2% 4%;container-type:inline-size}
+  .tv-top{grid-column:1/3;display:flex;justify-content:space-between;align-items:center}
+  .tv-top .round{font-size:2.2cqw;font-weight:900;letter-spacing:-.01em}
+  .tv-top .round span{color:var(--acc)}
+  .tv-top .clock{font-size:4.2cqw;font-weight:900;font-variant-numeric:tabular-nums;color:var(--acc);text-shadow:0 0 18px var(--acc)}
+  .tv-left{display:flex;flex-direction:column;justify-content:center;gap:1.6cqw}
+  .tv-left .ask{font-size:5.4cqw;font-weight:900;letter-spacing:-.035em;line-height:.95}
+  .tv-left .eq{height:7cqw;gap:.6cqw}.tv-left .eq i{width:1cqw;border-radius:.5cqw}
+  .tv-ans{display:grid;grid-template-columns:1fr 1fr;gap:1.1cqw;align-content:center}
+  .tv-ans .ans{font-size:1.9cqw;padding:1.5cqw;border-radius:1.4cqw;gap:1cqw}
+  .tv-ans .ans i{width:2.8cqw;height:2.8cqw;font-size:1.5cqw;border-radius:.8cqw}
+  .tv-right{display:flex;flex-direction:column;justify-content:center;gap:1.3cqw}
+  .qr{display:flex;align-items:center;gap:1.4cqw;padding:1.2cqw;border-radius:1.4cqw;border:1px solid var(--line);background:#0e0d14}
+  .qr .code{width:7cqw;height:7cqw;border-radius:.6cqw;background:
+     conic-gradient(from 90deg at 30% 30%, #fff 25%, #000 0 50%, #fff 0 75%, #000 0) 0 0/1.2cqw 1.2cqw;
+     box-shadow:0 0 0 .5cqw #fff}
+  .qr p{font-size:1.4cqw;color:var(--dim);font-weight:600}.qr b{display:block;color:var(--ink);font-size:1.7cqw}
+  .score{grid-column:1/3;display:flex;gap:1.2cqw}
+  .pl{flex:1;display:flex;align-items:center;gap:1cqw;padding:1cqw 1.3cqw;border-radius:1.3cqw;background:#111018;border:1px solid var(--line)}
+  .pl .dot{width:3cqw;height:3cqw;font-size:1.3cqw;background:var(--k)}
+  .pl b{font-size:1.6cqw}.pl em{margin-left:auto;font-style:normal;font-weight:900;font-size:2.2cqw;font-variant-numeric:tabular-nums}
+  .pl .ok{font-size:1.1cqw;color:var(--acc);font-weight:800;letter-spacing:.1em}
+
+  /* reveal (TV) */
+  .rv .stage{grid-template-columns:auto 1fr;align-items:center}
+  .art{width:24cqw;height:24cqw;border-radius:2cqw;position:relative;
+       background:linear-gradient(135deg,#fde047,#f97316 45%,#be185d);
+       box-shadow:0 0 6cqw color-mix(in srgb,#f97316 60%,transparent), 0 0 0 1px rgba(255,255,255,.15)}
+  .art::after{content:"";position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle,#111 18%,transparent 19%),
+       repeating-radial-gradient(circle,#1a1a1a 0 .4cqw,#262626 .4cqw .8cqw)}
+  .rv-text .year{font-size:9cqw;font-weight:900;letter-spacing:-.05em;line-height:.9;color:var(--acc);text-shadow:0 0 3cqw color-mix(in srgb,var(--acc) 60%,transparent)}
+  .rv-text .song{font-size:3.6cqw;font-weight:900;letter-spacing:-.02em;margin-top:1cqw}
+  .rv-text .artist{font-size:2cqw;color:var(--dim);font-weight:700;margin-top:.4cqw}
+  .rv-text .got{margin-top:2cqw;display:flex;gap:1cqw;flex-wrap:wrap}
+  .chip{font-size:1.5cqw;font-weight:800;padding:.7cqw 1.3cqw;border-radius:99px;background:#16151d;border:1px solid var(--line)}
+  .chip.win{background:var(--acc);color:#000;border-color:var(--acc)}
+
+  .notes{max-width:1100px;margin:40px auto 0;color:var(--dim);font-size:15px;line-height:1.6}
+  .notes b{color:var(--ink)}
+  .swatches{display:flex;gap:8px;margin:10px 0 4px;flex-wrap:wrap}
+  .swatches span{font-size:12px;font-weight:900;padding:6px 10px;border-radius:8px;color:#000}
+</style>
+</head>
+<body>
+
+<header class="page">
+  <h1>Know Your Music — new look</h1>
+  <p>Mockup only. Concert night: dark stage, one spotlight, one bright color per decade, big type, answers as solid cards. Nothing is built yet.</p>
+</header>
+
+<div class="label">1 · TV — the round (10-foot screen)</div>
+<div class="row">
+  <div class="tvwrap"><div class="tv"><div class="stage" style="--acc:var(--d90)">
+    <div class="tv-top">
+      <div class="round"><span>'90s</span> · Song 3 of 10</div>
+      <div class="clock">0:18</div>
+    </div>
+    <div class="tv-left">
+      <div class="kicker" style="font-size:1.3cqw">Now playing</div>
+      <div class="ask">Name<br>that song.</div>
+      <div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="bar" style="height:.6cqw"><b></b></div>
+    </div>
+    <div class="tv-right">
+      <div class="tv-ans">
+        <div class="ans" style="--k:var(--d60)"><i>A</i>Creep</div>
+        <div class="ans" style="--k:var(--d80)"><i>B</i>Waterfalls</div>
+        <div class="ans" style="--k:var(--d70)"><i>C</i>Losing My Religion</div>
+        <div class="ans" style="--k:var(--d00)"><i>D</i>Livin' la Vida Loca</div>
+      </div>
+      <div class="qr"><div class="code"></div><p><b>Scan to play</b>Your phone is your buzzer</p></div>
+    </div>
+    <div class="score">
+      <div class="pl" style="--k:var(--d70)"><div class="dot">T</div><b>Tom</b><span class="ok">LOCKED</span><em>6</em></div>
+      <div class="pl" style="--k:var(--d80)"><div class="dot">J</div><b>Jess</b><span class="ok">LOCKED</span><em>4</em></div>
+      <div class="pl" style="--k:var(--d00)"><div class="dot">M</div><b>Max</b><em>3</em></div>
+      <div class="pl" style="--k:var(--d60)"><div class="dot">A</div><b>Ava</b><em>2</em></div>
+    </div>
+  </div></div></div>
+</div>
+
+<div class="label">2 · TV — the reveal</div>
+<div class="row">
+  <div class="tvwrap rv"><div class="tv"><div class="stage" style="--acc:var(--d90);padding:5% 6%;gap:5%">
+    <div class="art"></div>
+    <div class="rv-text">
+      <div class="kicker" style="font-size:1.3cqw">It was</div>
+      <div class="song">Waterfalls</div>
+      <div class="artist">TLC</div>
+      <div class="year">1995</div>
+      <div class="got"><span class="chip win">Tom +4</span><span class="chip win">Jess +4</span><span class="chip">Max —</span><span class="chip">Ava —</span></div>
+    </div>
+  </div></div></div>
+</div>
+
+<div class="label">3 · Phone — home &amp; phone — controller</div>
+<div class="row">
+  <div>
+    <div class="phone"><div class="stage" style="--acc:var(--d70)">
+      <div class="brand"><b>KNOW YOUR <span>MUSIC</span></b><div class="gear">⚙</div></div>
+      <div class="modes"><span class="on">Song</span><span>Artist</span><span>Year</span></div>
+      <div class="h2">Pick a decade</div>
+      <div class="sub">A clip plays. Name the song.</div>
+      <div class="decades">
+        <div class="dec" style="--c:var(--d60)"><b>'60s</b><small>Best 7</small></div>
+        <div class="dec" style="--c:var(--d70)"><b>'70s</b><small>Best 9</small></div>
+        <div class="dec" style="--c:var(--d80)"><b>'80s</b><small>Best 6</small></div>
+        <div class="dec" style="--c:var(--d90)"><b>'90s</b><small>Best 10</small></div>
+        <div class="dec" style="--c:var(--d00)"><b>2000s</b><small>New</small></div>
+        <div class="dec" style="--c:var(--d10)"><b>2010s</b><small>New</small></div>
+      </div>
+      <div class="ctas"><div class="btn main">Surprise me</div><div class="btn ghost">Play on TV</div></div>
+      <div class="tabs"><span class="on">Play</span><span>Scores</span><span>Playlists</span></div>
+    </div></div>
+    <div class="cap">Home — Song is the default</div>
+  </div>
+  <div>
+    <div class="phone"><div class="stage" style="--acc:var(--d90)">
+      <div class="ctl-top"><div class="me"><div class="dot" style="background:var(--d70)">T</div>Tom · 6 pts</div><span>Song 3/10</span></div>
+      <div class="ctl-q">Listen on the TV</div>
+      <div class="ctl-eq"><div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="answers">
+        <div class="ans" style="--k:var(--d60)"><i>A</i>Creep</div>
+        <div class="ans picked" style="--k:var(--d80)"><i>B</i>Waterfalls</div>
+        <div class="ans" style="--k:var(--d70)"><i>C</i>Losing My Religion</div>
+        <div class="ans" style="--k:var(--d00)"><i>D</i>Livin' la Vida Loca</div>
+      </div>
+      <div class="ctl-foot">Locked in · worth 4</div>
+    </div></div>
+    <div class="cap">Controller — after scanning the TV</div>
+  </div>
+</div>
+
+<div class="notes">
+  <b>What changes from today</b><br>
+  • Rainbow bubbles → solid answer cards with a colored letter.<br>
+  • Grey "?" tile → live equalizer; real album art glows only on the reveal.<br>
+  • Purple/orange gradient → dark stage, one spotlight in the decade's color.<br>
+  • Bigger, brighter type. No "best —" placeholders.<br>
+  • Buttons get room above the tab bar.<br>
+  <b>One color per decade</b>
+  <div class="swatches">
+    <span style="background:var(--d60)">'60s</span><span style="background:var(--d70)">'70s</span><span style="background:var(--d80)">'80s</span>
+    <span style="background:var(--d90)">'90s</span><span style="background:var(--d00)">2000s</span><span style="background:var(--d10)">2010s</span>
+  </div>
+</div>
+</body>
+</html>
