@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Join the game · Know Your Music</title>
+<!-- KYM-1890: the QR code on the Apple TV opens this page with ?tv=ABCD.
+     It opens the app on that TV's room; without the app, it offers the App Store. -->
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background:
+         radial-gradient(ellipse at top, rgba(34,211,238,.28), transparent 60%), #07060b;
+         color: #fff; font: 17px/1.4 -apple-system, system-ui, sans-serif; text-align: center; }
+  main { padding: 32px 24px; max-width: 420px; }
+  h1 { font-size: 30px; font-weight: 800; margin: 0 0 6px; }
+  .code { font: 800 44px ui-monospace, Menlo, monospace; color: #22d3ee; letter-spacing: 4px; margin: 14px 0 22px; }
+  a.btn { display: block; padding: 15px; margin: 12px 0; border-radius: 16px; font-weight: 800;
+          text-decoration: none; }
+  .open { background: #ff5d8f; color: #07060b; box-shadow: 0 0 24px rgba(255,93,143,.5); }
+  .store { background: #111018; color: #fff; border: 1px solid rgba(255,255,255,.22); }
+  p { color: #9a93b3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Know Your Music</h1>
+  <p id="lead">Joining the TV…</p>
+  <div class="code" id="code"></div>
+  <a class="btn open" id="open" href="#">Open Know Your Music</a>
+  <a class="btn store" id="store" href="https://apps.apple.com/app/id6820180442">Get it on the App Store</a>
+  <p id="hint">No app yet? Get it, then scan the TV again.</p>
+</main>
+<script>
+  const raw = new URLSearchParams(location.search).get('tv') || '';
+  const code = raw.trim().toUpperCase();
+  const ok = /^[A-HJ-NP-Z]{4}$/.test(code);   // four letters, no I or O (RoomCode in the app)
+  const open = document.getElementById('open');
+  if (ok) {
+    document.getElementById('code').textContent = code;
+    const app = 'knowyourmusic://join?tv=' + code;
+    open.href = app;
+    location.href = app;   // opens the app on this TV's room if it is installed
+    setTimeout(() => { document.getElementById('lead').textContent = 'Tap to join the TV.'; }, 1500);
+  } else {
+    open.style.display = 'none';
+    document.getElementById('lead').textContent = 'Scan the code on the TV to join.';
+  }
+</script>
+</body>
+</html>
