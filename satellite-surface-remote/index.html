@@ -3,207 +3,292 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Surface Remote for Companion turns an iPhone or iPad into a button surface for Bitfocus Companion over the Satellite API. Setup, pages, artwork, saved connection, Multi-Instance, Dashboard, Operator mode and troubleshooting.">
-  <title>Surface Remote for Companion | Help and setup</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <title>Surface Remote for Companion — iPhone &amp; iPad button deck for Bitfocus Companion</title>
+  <meta name="description" content="Surface Remote turns your iPhone or iPad into a live button surface for Bitfocus Companion. Live key colours and text, dashboards, crew Operator mode, two surfaces on iPad. Free on the App Store, no ads.">
+  <link rel="canonical" href="https://mytombrown.com/satellite-surface-remote/">
+  <meta name="apple-itunes-app" content="app-id=6773176254">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mytombrown.com">
+  <meta property="og:title" content="Surface Remote for Companion">
+  <meta property="og:description" content="Your Bitfocus Companion buttons, live on iPhone and iPad. Free on the App Store.">
+  <meta property="og:url" content="https://mytombrown.com/satellite-surface-remote/">
+  <meta property="og:image" content="https://mytombrown.com/satellite-surface-remote/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a1020">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/satellite-surface-remote-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sr.css?v=4">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Surface Remote for Companion",
+    "alternateName": "Surface Remote",
+    "operatingSystem": "iOS 17 or later, iPadOS 17 or later",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Turns an iPhone or iPad into a live button surface for Bitfocus Companion over the Satellite API.",
+    "url": "https://mytombrown.com/satellite-surface-remote/",
+    "downloadUrl": "https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254",
+    "installUrl": "https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254",
+    "image": "https://mytombrown.com/satellite-surface-remote/media/og.jpg",
+    "screenshot": [
+      "https://mytombrown.com/satellite-surface-remote/media/iphone-01-surface.jpg",
+      "https://mytombrown.com/satellite-surface-remote/media/ipad-03-two-up.jpg"
+    ],
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Surface Remote for Companion" },
+      { "@type": "Offer", "price": "9.99", "priceCurrency": "USD", "name": "Multi-Instance (in-app purchase)" }
+    ],
+    "author": { "@type": "Person", "name": "Tom Brown", "url": "https://mytombrown.com/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What do I need to use Surface Remote?", "acceptedAnswer": { "@type": "Answer", "text": "Bitfocus Companion running on a computer on the same network as your iPhone or iPad, with Companion's Satellite listener on (WebSocket port 16623). iOS or iPadOS 17 or later." } },
+      { "@type": "Question", "name": "Is Surface Remote free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The app is free with no ads. Multi-Instance is one optional $9.99 purchase that adds many saved Companions, two surfaces at once on iPad, and Siri, Shortcuts and Action button presses." } },
+      { "@type": "Question", "name": "Does it work over the internet?", "acceptedAnswer": { "@type": "Answer", "text": "It talks to Companion on your own network. Phone and Companion computer need to see each other, on the same Wi-Fi or LAN, or over your own VPN." } },
+      { "@type": "Question", "name": "Is there an Android version?", "acceptedAnswer": { "@type": "Answer", "text": "An Android beta is planned. Sign up on the Android beta page and we will email you when it opens." } },
+      { "@type": "Question", "name": "Is Surface Remote made by Bitfocus?", "acceptedAnswer": { "@type": "Answer", "text": "No. Surface Remote is an independent app. It is not affiliated with, endorsed by or sponsored by Bitfocus. Companion is a product of Bitfocus AS." } }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="mytombrown.com home">
-      <img class="brand-icon" src="/assets/squishy-math-192.png" alt="" width="44" height="44">
-      <span>mytombrown.com</span>
-    </a>
-    <nav aria-label="Apps">
-      <a href="/">Home</a>
-      <a href="/squishy-math/">Squishy Math</a>
-      <a href="/squishy-words/">Squishy Words</a>
-      <a href="/team-assist/">Team Assist</a>
-      <a href="/srt-stream-tester/">SRT Stream Tester</a>
-      <a href="/family-dinner-plans/">Family Dinner Plans</a>
-      <a href="/satellite-surface-remote/" aria-current="page">Satellite Surface Remote</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="./"><img src="../assets/satellite-surface-remote-192.png" alt="" width="34" height="34">Surface Remote</a>
+      <nav class="links" aria-label="Surface Remote">
+        <a href="#features">Features</a>
+        <a class="wide" href="#screens">Screens</a>
+        <a href="#video">Video</a>
+        <a class="wide" href="#pricing">Pricing</a>
+        <a href="help/">Help</a>
+        <a href="android-beta/">Android beta</a>
+      </nav>
+      <a class="get" href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254">Get the app</a>
+    </div>
   </header>
 
   <main>
-    <section class="hero with-icon">
-      <img class="hero-icon" src="/assets/satellite-surface-remote-192.png" alt="" width="120" height="120">
-      <div>
-        <p class="eyebrow">Companion for Live Shows · iPhone · iPad</p>
-        <h1>Surface Remote for Companion</h1>
-        <p class="lede">Your iPhone or iPad becomes a button surface for Bitfocus Companion. Press buttons, change pages, see live button text and colour. On your home screen it is called Surface Remote.</p>
-        <div class="actions">
-          <span class="status dev">Version 1.1.4 on the App Store · 1.1.5 (build 11) in TestFlight · Free · Multi-Instance $9.99</span>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="kicker">For Bitfocus Companion</p>
+          <h1>Your Companion buttons, live on iPhone and iPad.</h1>
+          <p class="lede">Surface Remote turns the phone in your pocket into a real button surface for Companion. Live colours, live text, real presses, the moment Companion changes them.</p>
+          <div class="cta">
+            <a class="badge" href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254" aria-label="Download Surface Remote for Companion on the App Store">
+              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="162" height="54">
+            </a>
+            <a class="ghost" href="#video">Watch it run a show</a>
+          </div>
+          <ul class="facts">
+            <li>Free, no ads</li>
+            <li>iPhone and iPad</li>
+            <li>No account</li>
+            <li>Nothing collected</li>
+          </ul>
+        </div>
+        <div class="stage">
+          <div class="glow"></div>
+          <div class="device phone">
+            <video src="media/iphone-1-show.mp4" poster="media/iphone-1-show-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Surface Remote on an iPhone switching cameras and going live through Companion"></video>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="block" id="getting-started">
-      <p class="eyebrow">Getting started</p>
-      <h2>Five steps to a working surface.</h2>
-      <ol class="steps">
-        <li><strong>Install Companion.</strong> Get Bitfocus Companion from bitfocus.io and run it on a computer on the same Wi-Fi or network as your phone.</li>
-        <li><strong>Turn on Satellite.</strong> In Companion's Settings, make sure the Satellite <strong>WebSocket</strong> listener is on. Its port is <strong>16623</strong> unless you changed it.</li>
-        <li><strong>Allow Local Network.</strong> iOS asks once. Tap <strong>Allow</strong>.</li>
-        <li><strong>Tap your Companion.</strong> The Connect screen lists it under <strong>Found on network</strong>. Tap it. The app switches to the Surface screen when it is Online.</li>
-        <li><strong>Not listed?</strong> Type the computer's address in Host (Companion's launcher window shows it, for example <code>192.168.1.50</code>) and the port in Port. Tap <strong>Connect</strong>.</li>
-      </ol>
-      <p>The app remembers your last connection and connects to it when it opens. Free, nothing to buy.</p>
-    </section>
-
-    <section class="block" id="multi-instance">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">Saved connection · free · from 1.1.3</p>
-          <h2>One Companion, remembered.</h2>
-          <ul class="big-list">
-            <li><strong>Free:</strong> host, port, surface name and surface settings are kept.</li>
-            <li><strong>Opens connected.</strong> The last connection is used at launch. Turn off <strong>Auto-connect last</strong> in Settings to stop that.</li>
-            <li><strong>Bought Save Connection or the paid app before?</strong> You keep everything. Saving is now free for everyone.</li>
-            <li><strong>Lock icons</strong> mark Multi-Instance features. Tap one to see the price.</li>
-          </ul>
+    <section class="band" id="features">
+      <div class="wrap">
+        <div class="head">
+          <h2>Everything Companion shows, in your hand.</h2>
+          <p>Set your buttons up in Companion as always. Surface Remote shows them and presses them, so the operator can move.</p>
         </div>
-        <div>
-          <p class="eyebrow">Multi-Instance · $9.99 in-app</p>
-          <h2>Many Companions. Two at once on iPad.</h2>
-          <ul class="big-list">
-            <li><strong>Save Server</strong> keeps each one in the Servers list. Star one to connect to it first.</li>
-            <li><strong>Tap the name</strong> at the top of the Surface screen to switch. Pick a saved server or a Companion on your network. The surface shows <strong>Connecting</strong>, then its buttons.</li>
-            <li><strong>iPad: Second surface.</strong> Two surfaces at once. Each names its own Companion and has its own page arrows. <strong>✕</strong> on the second one closes it.</li>
-            <li><strong>Biggest keys, automatically.</strong> On iPad the surfaces sit top and bottom or side by side — whichever gives bigger keys. Rotate and it re-fits.</li>
-            <li><strong>iPhone Duo open:</strong> two surfaces too, like the iPad. Upright they stack; sideways, the page and tab buttons sit in the strip by the camera. New in 1.1.5.</li>
-            <li><strong>Siri, Shortcuts, Action button:</strong> in the Shortcuts app add <strong>Press Companion Button</strong> and pick the page, row and column (row and column start at 0, as Companion shows). Or say "Press a button in Surface Remote". Needs Companion 5 with Satellite subscriptions on. New in 1.1.5.</li>
-            <li>Companion lists each side as <strong>its own surface</strong>. Two sides on one Companion is fine.</li>
-            <li><strong>Restore Purchases</strong> is in Settings › Purchases. One purchase covers your devices on the same Apple Account.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="two-instances">
-      <p class="eyebrow">Multi-Instance · how to set up two</p>
-      <h2>Two Companions, or two surfaces.</h2>
-      <ol class="steps">
-        <li><strong>Buy Multi-Instance.</strong> Settings tab (gear) › <strong>Purchases</strong>.</li>
-        <li><strong>Connect to the first.</strong> Tap your Companion on the Connect screen. <strong>Save Server</strong> keeps it.</li>
-        <li><strong>iPad: tap Second surface.</strong> A second surface opens below or beside.</li>
-        <li><strong>Pick its Companion.</strong> Tap the name at the top of that surface. Choose a saved server or one on your network. Same Companion twice is fine.</li>
-        <li><strong>Done with it?</strong> Tap <strong>✕</strong> on the second surface.</li>
-        <li><strong>In Companion:</strong> open <strong>Surfaces</strong>. Each side is listed on its own. Set its page there.</li>
-      </ol>
-      <p>The name at the top of each surface is the Companion it is on:</p>
-      <ul class="big-list">
-        <li><strong>Your saved name</strong> for that address, if you saved one.</li>
-        <li>Otherwise <strong>the name Companion gives itself</strong> on the network, for example <strong>Companion (Control Room)</strong>.</li>
-        <li>Otherwise <strong>its address</strong>. A Companion that does not announce itself shows as <strong>Companion at 192.168.1.82</strong>.</li>
-      </ul>
-      <p>The <strong>Surface Name</strong> on the Connect screen is what Companion calls this device.</p>
-      <img src="/assets/surface-remote-ipad-two-up.jpg" alt="iPad showing two Companion surfaces, SR Live A on top and SR Live B below" width="1200" height="900" style="max-width:100%;height:auto;border-radius:12px">
-
-    </section>
-
-    <section class="block" id="using-the-surface">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">Pages and buttons</p>
-          <h2>It follows Companion.</h2>
-          <ul class="big-list">
-            <li><strong>Tap a button</strong> to press it. Hold to hold it. The key pushes in, flashes a ring when you let go, and the iPhone gives a light tap.</li>
-            <li><strong>Up / Down</strong> buttons change the Companion page. The page number shows at the top.</li>
-            <li><strong>Button text and colour</strong> update live from Companion.</li>
-            <li><strong>Rotate button</strong> (top of the Surface screen) stands the buttons upright: hold the phone upright and Companion's columns become rows. Tap it again for sideways.</li>
-            <li>In Companion, the phone shows under <strong>Surfaces</strong>. Set its page and name there.</li>
-            <li><strong>PIN lock.</strong> If Companion locks the surface with a PIN, the keys dim and a keypad shows. Type the PIN. The keys come back when Companion unlocks.</li>
-          </ul>
-        </div>
-        <div>
-          <p class="eyebrow">Settings tab · new in 1.1</p>
-          <h2>Tap the gear.</h2>
-          <ul class="big-list">
-            <li>The gear tab holds <strong>App</strong>, <strong>Connection</strong>, <strong>Surface</strong>, <strong>Purchases</strong> and <strong>Diagnostics</strong>. It turns with the phone.</li>
-            <li><strong>Rows and Columns</strong> set the grid. Default 4 × 8.</li>
-            <li><strong>Artwork</strong> Off shows text and colour only. <strong>Off is fastest.</strong> 72 or 96 shows Companion's button pictures.</li>
-            <li><strong>Text Size</strong> makes labels bigger or smaller.</li>
-            <li><strong>Advanced layout</strong> adds encoder (knob) controls.</li>
-            <li><strong>Press feedback</strong> and <strong>Haptic on press</strong> (iPhone) turn the press flash and tap off or on. Both on by default.</li>
-            <li><strong>Auto reconnect</strong> comes back by itself if Companion restarts.</li>
-            <li>Settings › App: <strong>Keep screen awake while connected</strong> stops the phone locking mid-show.</li>
-            <li>Settings › App: <strong>Theme</strong>: System, Light or Dark.</li>
-            <li>Settings › App: <strong>Request a feature</strong>: type your idea and tap Send. Mail opens with it filled in. New in 1.1.4.</li>
-            <li><strong>Diagnostics</strong> shows the server, latency, reconnects, Companion and Satellite versions, and uptime. <strong>Share Log</strong> sends the connection log.</li>
-            <li>The <strong>Connect</strong> screen turns with the phone too: one column upright, two side by side sideways.</li>
-          </ul>
+        <div class="features">
+          <article class="feature">
+            <div class="key" style="background:var(--blue);color:var(--blue)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+            <h3>Live keys<span class="tag free">Free</span></h3>
+            <p>Text, colour and artwork straight from Companion. Tap to press, hold to hold, page up and down.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--teal);color:var(--teal)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+            <h3>Finds Companion<span class="tag free">Free</span></h3>
+            <p>Your Companions show up on the Connect screen. One tap connects, and it reconnects on its own.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--green);color:var(--green)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M10 10v10"/></svg></div>
+            <h3>Your own dashboard<span class="tag free">Free</span></h3>
+            <p>Pull the keys you need from any Companion page onto one screen. Saved for each Companion.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--amber);color:var(--amber)"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M17 11h5M19.5 8.5v5"/></svg></div>
+            <h3>Operator mode for crew<span class="tag free">Free</span></h3>
+            <p>Share a QR code. A crew phone sees only its own keys and talks to Companion directly. Revoke in seconds.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--violet);color:var(--violet)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/></svg></div>
+            <h3>Two at once<span class="tag">Multi-Instance</span></h3>
+            <p>Two surfaces side by side on iPad or an open iPhone Duo. Same Companion or two different ones.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--pink);color:var(--pink)"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
+            <h3>Siri, Shortcuts, Action button<span class="tag">Multi-Instance</span></h3>
+            <p>Press a Companion key without opening the app. Say it, run it in a Shortcut, or put it on the Action button.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="block" id="dashboard">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">Custom Dashboard · new in 1.1</p>
-          <h2>Your keys, one screen.</h2>
-          <ul class="big-list">
-            <li>Open the <strong>Dashboard</strong> tab. Tap <strong>Add keys</strong>.</li>
-            <li>Use the page arrows to find a key on <strong>any Companion page</strong>. Tap it to add it. Tap <strong>Done</strong>.</li>
-            <li>Keys stay live: text, colour and state follow Companion. Tap to press.</li>
-            <li><strong>Edit</strong> removes keys. The Dashboard is kept for each server.</li>
-            <li>Needs Companion 5 with <strong>Satellite subscriptions</strong> on. If they are off, the tab says so.</li>
-          </ul>
+    <section class="band alt" id="screens">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <h2>Built for the show, not the desk.</h2>
+            <ul class="points">
+              <li><strong>PIN lock.</strong> If Companion locks the surface, a keypad shows. Type the PIN, keys come back.</li>
+              <li><strong>Stays awake.</strong> The screen does not sleep while you are connected.</li>
+              <li><strong>Stand it up.</strong> Turn the grid upright for a phone held in one hand.</li>
+              <li><strong>Feel the press.</strong> Keys push in, flash, and give a light tap on iPhone.</li>
+              <li><strong>Knobs too.</strong> Swipe a key to turn a Companion encoder.</li>
+            </ul>
+          </div>
+          <div class="stage">
+            <div class="glow"></div>
+            <div class="device pad"><img src="media/ipad-03-two-up.jpg" alt="iPad showing two Companion surfaces, Front of House above Main Stage" width="1600" height="1200" loading="lazy"></div>
+          </div>
         </div>
-        <div>
-          <p class="eyebrow">Operator mode · new in 1.1</p>
-          <h2>Hand a crew member only their keys.</h2>
-          <ul class="big-list">
-            <li>On your Dashboard tap <strong>Share</strong>. Name the role, pick its keys, tap <strong>Show QR</strong>.</li>
-            <li>On the crew phone: Connect › <strong>Operator</strong>. Scan the QR. That phone shows only those keys.</li>
-            <li>Your phone can be off. The crew phone talks to Companion directly.</li>
-            <li><strong>Revoke</strong> in the same Share sheet. Their keys go within seconds.</li>
-            <li><strong>One-time setup:</strong> in Companion, add a custom variable named <code>surfaceremote_roles</code>. The app tells you if it is missing. Companion's HTTP API must be on.</li>
-          </ul>
+
+        <div class="head" style="margin-top:clamp(56px,8vw,96px)">
+          <h2>See the screens.</h2>
+        </div>
+        <div class="reel" id="reel">
+          <figure><div class="device phone"><img src="media/iphone-01-surface.jpg" alt="iPhone surface with 32 Companion keys: cameras, on air, mics and playback" width="1600" height="736" loading="lazy"></div><figcaption><b>The surface</b>Every key, live from Companion.</figcaption></figure>
+          <figure><div class="device phone"><img src="media/iphone-07-dashboard.jpg" alt="Dashboard with chosen keys from several Companion pages" width="1600" height="736" loading="lazy"></div><figcaption><b>Dashboard</b>Your keys from any page, on one screen.</figcaption></figure>
+          <figure><div class="device phone"><img src="media/iphone-09-operator.jpg" alt="Operator view for the Stage Left role showing only its keys" width="1600" height="736" loading="lazy"></div><figcaption><b>Operator</b>The crew sees only the keys you give them.</figcaption></figure>
+        </div>
+        <div class="reelnav"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div>
+      </div>
+    </section>
+
+    <section class="band" id="video">
+      <div class="wrap">
+        <div class="head">
+          <h2>Watch it run a show.</h2>
+          <p>Filmed live: the app driving a real Companion.</p>
+        </div>
+        <div class="videos">
+          <figure>
+            <div class="device pad"><video src="media/ipad-1-show.mp4" poster="media/ipad-1-show-poster.jpg" controls playsinline preload="none" aria-label="iPad running a show with Surface Remote"></video></div>
+            <figcaption>Run a show from iPad.</figcaption>
+          </figure>
+          <figure>
+            <div class="device pad"><video src="media/ipad-2-more.mp4" poster="media/ipad-2-more-poster.jpg" controls playsinline preload="none" aria-label="iPad with two Companion surfaces at once"></video></div>
+            <figcaption>Two Companions on one iPad.</figcaption>
+          </figure>
+          <figure>
+            <div class="device phone"><video src="media/iphone-2-more.mp4" poster="media/iphone-2-more-poster.jpg" controls playsinline preload="none" aria-label="iPhone switching between Companions"></video></div>
+            <figcaption>Switch Companions on iPhone.</figcaption>
+          </figure>
+          <figure>
+            <div class="device phone"><video src="media/iphone-1-show.mp4" poster="media/iphone-1-show-poster.jpg" controls playsinline preload="none" aria-label="iPhone running a show"></video></div>
+            <figcaption>Run a show from iPhone.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="block" id="troubleshooting">
-      <p class="eyebrow">Troubleshooting</p>
-      <h2>If it will not connect.</h2>
-      <ul class="big-list">
-        <li><strong>Stuck on Connecting or Offline?</strong> Check iOS Settings › Privacy &amp; Security › <strong>Local Network</strong>. This app must be on. Without it the app cannot reach Companion.</li>
-        <li><strong>Wrong port.</strong> The app uses the WebSocket port (<strong>16623</strong>), not the TCP port (16622).</li>
-        <li><strong>Same network.</strong> Phone and Companion computer must be on the same network. Guest Wi-Fi often blocks devices from seeing each other.</li>
-        <li><strong>Firewall.</strong> Allow Companion through the computer's firewall.</li>
-        <li><strong>Companion closed or restarted.</strong> The status pill reads Offline. With Auto reconnect on, it comes back Online when Companion does.</li>
-        <li><strong>Buttons slow to update?</strong> Set Artwork to <strong>Off</strong>.</li>
-        <li><strong>Up / Down show no picture?</strong> With Artwork off they show as text labels. That is expected.</li>
-        <li><strong>Want the phone upright?</strong> Tap the rotate button on the Surface screen.</li>
-        <li><strong>Connection forgotten?</strong> Update to 1.1.3. It remembers your last connection for free.</li>
-        <li><strong>Saved servers gone?</strong> They are kept on the device. Buy or restore Multi-Instance to see them again.</li>
-        <li><strong>A PIN pad covers the keys?</strong> Companion's PIN lock is on. Type the PIN on the app's keypad.</li>
-        <li><strong>Need help from support?</strong> Settings › Diagnostics › <strong>Share Log</strong> sends the connection log. Attach it to your email.</li>
-      </ul>
-    </section>
-
-    <section class="block" id="privacy">
-      <p class="eyebrow">Privacy</p>
-      <h2>No account. Nothing collected.</h2>
-      <p>The app talks only to the Companion server you use. Saved servers stay on your device. The camera is used only to scan an Operator QR code, on the device. <a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy policy</a>.</p>
-      <p>Not affiliated with, endorsed by, or sponsored by Bitfocus. Companion is a product of Bitfocus AS.</p>
-    </section>
-
-    <section class="contact-band">
-      <div>
-        <p class="eyebrow">Questions?</p>
-        <h2>Email support</h2>
+    <section class="band alt" id="pricing">
+      <div class="wrap">
+        <div class="head">
+          <h2>Free. One upgrade if you need more.</h2>
+          <p>No ads, no subscription, no account.</p>
+        </div>
+        <div class="price">
+          <div class="plan">
+            <h3>Surface Remote</h3>
+            <p class="amt">Free</p>
+            <p class="muted">Everything one show needs.</p>
+            <ul>
+              <li>Live keys, pages, artwork, encoders</li>
+              <li>Finds Companion, remembers it, reconnects</li>
+              <li>Dashboard</li>
+              <li>Operator mode for crew phones</li>
+              <li>PIN lock, keep awake, light and dark</li>
+            </ul>
+          </div>
+          <div class="plan pro">
+            <h3>Multi-Instance</h3>
+            <p class="amt">$9.99</p>
+            <p class="muted">One-time in-app purchase, for all your devices on one Apple Account.</p>
+            <ul>
+              <li>Save many Companions, switch in one tap</li>
+              <li>Two surfaces at once on iPad and iPhone Duo</li>
+              <li>Siri, Shortcuts and the Action button</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="android">
+          <div>
+            <h2>On Android? Join the beta.</h2>
+            <p>Surface Remote is coming to Android phones and tablets. Leave your details and we will email you when the beta opens.</p>
+          </div>
+          <a class="btn green" href="android-beta/">Sign up for the Android beta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="faq" style="padding-top:0">
+      <div class="wrap">
+        <div class="head"><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>What do I need?</summary><p>Bitfocus Companion on a computer on the same network as your iPhone or iPad, with Companion's Satellite listener on (port 16623). iOS or iPadOS 17 or later. Dashboard, Operator mode and Siri presses need Companion 5 with Satellite subscriptions on.</p></details>
+          <details><summary>Is it really free?</summary><p>Yes. No ads, no account, no subscription. Multi-Instance is one optional $9.99 purchase.</p></details>
+          <details><summary>Does it work over the internet?</summary><p>It talks to Companion on your own network. Phone and Companion computer need to see each other: same Wi-Fi or LAN, or your own VPN.</p></details>
+          <details><summary>Can two phones use one Companion?</summary><p>Yes. Each phone shows up in Companion as its own surface. Operator mode gives a crew phone only the keys you choose.</p></details>
+          <details><summary>Is there an Android version?</summary><p>A beta is planned. <a href="android-beta/">Sign up here</a> and we will email you when it opens.</p></details>
+          <details><summary>Is this made by Bitfocus?</summary><p>No. Surface Remote is an independent app, not affiliated with, endorsed by or sponsored by Bitfocus. Companion is a product of Bitfocus AS.</p></details>
+        </div>
+        <p style="margin-top:28px"><a class="btn light" href="help/">Read the full help and setup guide</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Thomas M Brown.</p>
-    <p><a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy</a> · <a href="/">All apps</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254">App Store</a>
+        <a href="help/">Help</a>
+        <a href="android-beta/">Android beta</a>
+        <a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy</a>
+        <a href="mailto:appstoresupportwithasmile@icloud.com">Support</a>
+        <a href="../">All apps</a>
+      </nav>
+      <p>Support: appstoresupportwithasmile@icloud.com. Surface Remote is not affiliated with, endorsed by or sponsored by Bitfocus. Companion is a product of Bitfocus AS.</p>
+    </div>
   </footer>
+  <script>
+  {
+    const reel = document.getElementById('reel');
+    const step = dir => reel.scrollBy({ left: dir * reel.clientWidth * 0.8, behavior: 'smooth' });
+    document.getElementById('prev').addEventListener('click', () => step(-1));
+    document.getElementById('next').addEventListener('click', () => step(1));
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    }
+  }
+  </script>
 </body>
 </html>

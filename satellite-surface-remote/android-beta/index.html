@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surface Remote for Companion — Android beta sign-up</title>
+  <meta name="description" content="Sign up to test Surface Remote for Bitfocus Companion on Android phones and tablets. We email you when the beta opens on Google Play.">
+  <link rel="canonical" href="https://mytombrown.com/satellite-surface-remote/android-beta/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Surface Remote for Companion — Android beta">
+  <meta property="og:description" content="Test Surface Remote for Bitfocus Companion on Android. Sign up and we will email you when the beta opens.">
+  <meta property="og:url" content="https://mytombrown.com/satellite-surface-remote/android-beta/">
+  <meta property="og:image" content="https://mytombrown.com/satellite-surface-remote/media/og.jpg">
+  <meta name="theme-color" content="#0a1020">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/satellite-surface-remote-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sr.css?v=4">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="../"><img src="../../assets/satellite-surface-remote-192.png" alt="" width="34" height="34">Surface Remote</a>
+      <nav class="links" aria-label="Surface Remote">
+        <a href="../">Overview</a>
+        <a href="../help/">Help</a>
+        <a href="../android-beta/" aria-current="page">Android beta</a>
+      </nav>
+      <a class="get" href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254">Get the iPhone app</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="kicker">Android beta</p>
+          <h1>Test Surface Remote on Android.</h1>
+          <p class="lede">Your Companion buttons on an Android phone or tablet. Sign up and we will email you when the beta opens on Google Play.</p>
+          <ul class="points">
+            <li><strong>Free</strong> to test.</li>
+            <li><strong>Google Play</strong> closed testing: we add the Google account you give us, then send you the join link.</li>
+            <li><strong>Android 10 or later</strong>, and Bitfocus Companion on your network.</li>
+          </ul>
+        </div>
+
+        <div>
+          <form class="formcard" id="beta" novalidate>
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" autocomplete="name" required maxlength="80">
+              <span class="err" id="name-err"></span>
+            </div>
+            <div class="field">
+              <label for="email">Google account email</label>
+              <small>The account signed in to Google Play on your Android device. We send the beta invite here.</small>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120">
+              <span class="err" id="email-err"></span>
+            </div>
+            <div class="field">
+              <label for="device">Phone or tablet</label>
+              <small>For example Pixel 9, Galaxy S25, Galaxy Tab S10.</small>
+              <input id="device" name="device" required maxlength="80">
+              <span class="err" id="device-err"></span>
+            </div>
+            <div class="field">
+              <label for="android">Android version</label>
+              <select id="android" name="android" required>
+                <option value="">Choose one</option>
+                <option>Android 16</option>
+                <option>Android 15</option>
+                <option>Android 14</option>
+                <option>Android 13</option>
+                <option>Android 12</option>
+                <option>Android 11</option>
+                <option>Android 10</option>
+                <option>Not sure</option>
+              </select>
+              <span class="err" id="android-err"></span>
+            </div>
+            <div class="field">
+              <label for="companion">Companion version</label>
+              <select id="companion" name="companion">
+                <option value="">Choose one (optional)</option>
+                <option>Companion 5</option>
+                <option>Companion 4</option>
+                <option>Older</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <label class="check"><input type="checkbox" id="ok" required> <span>Email me about the Surface Remote Android beta. My details are used only for the beta and deleted when it ends.</span></label>
+            <span class="err" id="ok-err"></span>
+            <button class="btn green" type="submit" id="send" style="width:100%">Sign me up</button>
+            <p class="muted" id="fail" style="display:none;margin:14px 0 0;font-size:15px">That did not send. Check your connection and try again, or email appstoresupportwithasmile@icloud.com.</p>
+          </form>
+          <div class="done formcard" id="done" role="status" aria-live="polite">
+            <h2 style="font-size:1.8rem">You're on the list.</h2>
+            <p class="muted" style="margin:12px 0 0">We will email you when the Android beta opens. Until then, Surface Remote is on the App Store for iPhone and iPad.</p>
+            <p style="margin:20px 0 0"><a class="btn light" href="../">Back to Surface Remote</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="../">Overview</a>
+        <a href="../help/">Help</a>
+        <a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy</a>
+        <a href="../../">All apps</a>
+      </nav>
+      <p>Sign-ups are kept in a private Google Form, used only to run the Android beta, and deleted when it ends. Not affiliated with Bitfocus.</p>
+    </div>
+  </footer>
+  <script>
+  {
+    // Google Form that stores sign-ups (owner: Tom). Each field maps to one form entry.
+    const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScEv6HD8GEO2SPYQZPS_wBi5zDQcyFdEZ4L-NIyUxmBXXcaSA/formResponse';
+    const ENTRY = { name: 'entry.1868602286', email: 'entry.1211463751', device: 'entry.2115773195', android: 'entry.323619470', companion: 'entry.731656385' };
+    const f = document.getElementById('beta');
+    const $ = id => document.getElementById(id);
+    const rules = {
+      name: v => v.trim().length >= 2 || 'Please enter your name.',
+      email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) || 'Please enter the email of your Google account.',
+      device: v => v.trim().length >= 2 || 'Please enter your phone or tablet model.',
+      android: v => v !== '' || 'Please choose your Android version.'
+    };
+    const check = id => {
+      const r = rules[id]($(id).value);
+      const bad = r !== true;
+      $(id).setAttribute('aria-invalid', bad ? 'true' : 'false');
+      $(id + '-err').textContent = bad ? r : '';
+      return !bad;
+    };
+    Object.keys(rules).forEach(id => $(id).addEventListener('blur', () => check(id)));
+    f.addEventListener('submit', async e => {
+      e.preventDefault();
+      let ok = Object.keys(rules).map(check).every(Boolean);
+      $('ok-err').textContent = $('ok').checked ? '' : 'Please tick the box so we can email you.';
+      ok = ok && $('ok').checked;
+      if (!ok) { const first = f.querySelector('[aria-invalid="true"]') || $('ok'); first.focus(); return; }
+      const body = new URLSearchParams();
+      for (const k in ENTRY) body.append(ENTRY[k], $(k).value.trim());
+      $('send').disabled = true; $('send').textContent = 'Sending…'; $('fail').style.display = 'none';
+      try {
+        await fetch(FORM, { method: 'POST', mode: 'no-cors', body });
+        f.style.display = 'none';
+        $('done').classList.add('show');
+        $('done').focus?.();
+      } catch (err) {
+        $('fail').style.display = 'block';
+        $('send').disabled = false; $('send').textContent = 'Sign me up';
+      }
+    });
+  }
+  </script>
+</body>
+</html>

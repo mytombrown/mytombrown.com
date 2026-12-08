@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /checkin/
+
+Sitemap: https://mytombrown.com/sitemap.xml

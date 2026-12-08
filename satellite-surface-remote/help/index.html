@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surface Remote for Companion — Help and setup</title>
+  <meta name="description" content="Set up Surface Remote for Bitfocus Companion: turn on Satellite, connect, pages and buttons, Dashboard, Operator mode, Multi-Instance, Siri and Shortcuts, settings and troubleshooting.">
+  <link rel="canonical" href="https://mytombrown.com/satellite-surface-remote/help/">
+  <meta name="apple-itunes-app" content="app-id=6773176254">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Surface Remote for Companion — Help and setup">
+  <meta property="og:description" content="Connect your iPhone or iPad to Bitfocus Companion in five steps.">
+  <meta property="og:url" content="https://mytombrown.com/satellite-surface-remote/help/">
+  <meta property="og:image" content="https://mytombrown.com/satellite-surface-remote/media/og.jpg">
+  <meta name="theme-color" content="#0a1020">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/satellite-surface-remote-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../sr.css?v=4">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="../"><img src="../../assets/satellite-surface-remote-192.png" alt="" width="34" height="34">Surface Remote</a>
+      <nav class="links" aria-label="Surface Remote">
+        <a href="../">Overview</a>
+        <a href="../help/" aria-current="page">Help</a>
+        <a href="../android-beta/">Android beta</a>
+      </nav>
+      <a class="get" href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254">Get the app</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom:40px">
+      <div class="wrap" style="display:block">
+        <p class="kicker">Help and setup · Version 1.1.5</p>
+        <h1>Set up Surface Remote.</h1>
+        <p class="lede">Connect your iPhone or iPad to Bitfocus Companion, then everything else the app does. On your home screen it is called Surface Remote.</p>
+        <nav class="toc" aria-label="On this page">
+          <a href="#start">Getting started</a>
+          <a href="#buttons">Pages and buttons</a>
+          <a href="#dashboard">Dashboard</a>
+          <a href="#operator">Operator mode</a>
+          <a href="#multi">Multi-Instance</a>
+          <a href="#siri">Siri and Shortcuts</a>
+          <a href="#settings">Settings</a>
+          <a href="#trouble">Troubleshooting</a>
+          <a href="#privacy">Privacy</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="band" style="padding-top:24px">
+      <div class="wrap doc">
+        <article class="sect" id="start">
+          <h2>Getting started</h2>
+          <p>Five steps to a working surface.</p>
+          <ol class="steps">
+            <li><strong>Install Companion.</strong> Get Bitfocus Companion from bitfocus.io and run it on a computer on the same Wi-Fi or network as your phone.</li>
+            <li><strong>Turn on Satellite.</strong> In Companion's Settings, make sure the Satellite WebSocket listener is on. Its port is <code>16623</code> unless you changed it.</li>
+            <li><strong>Allow Local Network.</strong> iOS asks once. Tap Allow.</li>
+            <li><strong>Tap your Companion.</strong> The Connect screen lists it under Found on network. Tap it. The app switches to the Surface screen when it is Online.</li>
+            <li><strong>Not listed?</strong> Type the computer's address in Host (Companion's launcher window shows it, for example 192.168.1.50) and the port in Port. Tap Connect.</li>
+          </ol>
+          <p class="tip">The app remembers your connection and connects to it when it opens. Turn off Auto-connect in Settings to stop that.</p>
+        </article>
+
+        <article class="sect" id="buttons">
+          <h2>Pages and buttons</h2>
+          <p>The surface follows Companion.</p>
+          <ul class="list">
+            <li><strong>Tap</strong> a button to press it. <strong>Hold</strong> to hold it. The key pushes in, flashes a ring when you let go, and the iPhone gives a light tap.</li>
+            <li><strong>Up and Down</strong> change the Companion page. The page number shows at the top.</li>
+            <li><strong>Live.</strong> Button text, colour and artwork update the moment Companion changes them.</li>
+            <li><strong>Rotate button</strong> (top of the Surface screen) stands the grid upright: Companion's columns become rows. Tap again for sideways.</li>
+            <li><strong>Encoders.</strong> Turn on Advanced layout in Settings, then swipe a key to turn a Companion knob.</li>
+            <li><strong>PIN lock.</strong> If Companion locks the surface with a PIN, the keys dim and a keypad shows. Type the PIN. The keys come back when Companion unlocks.</li>
+            <li><strong>In Companion</strong> the phone shows under Surfaces. Set its page and name there.</li>
+          </ul>
+        </article>
+
+        <article class="sect" id="dashboard">
+          <h2>Dashboard</h2>
+          <p>Your keys from any page, on one screen. Free.</p>
+          <ol class="steps">
+            <li>Open the <strong>Dashboard</strong> tab. Tap <strong>Add keys</strong>.</li>
+            <li>Use the page arrows to find a key on any Companion page. Tap it to add it. Tap <strong>Done</strong>.</li>
+            <li>Keys stay live: text, colour and state follow Companion. Tap to press.</li>
+            <li><strong>Edit</strong> removes keys. The Dashboard is kept for each Companion.</li>
+          </ol>
+          <p class="tip">Needs Companion 5 with Satellite subscriptions on. If they are off, the tab says so.</p>
+        </article>
+
+        <article class="sect" id="operator">
+          <h2>Operator mode</h2>
+          <p>Hand a crew member only their keys. Free.</p>
+          <ol class="steps">
+            <li>On your Dashboard tap <strong>Share</strong>. Name the role, pick its keys, tap <strong>Show QR</strong>.</li>
+            <li>On the crew phone: <strong>Connect › Operator</strong>. Scan the QR. That phone shows only those keys.</li>
+            <li>Your phone can be off. The crew phone talks to Companion directly.</li>
+            <li><strong>Revoke</strong> in the same Share sheet. Their keys go within seconds.</li>
+          </ol>
+          <p class="tip">One-time setup: in Companion, add a custom variable named <code>surfaceremote_roles</code>. The app tells you if it is missing. Companion's HTTP API must be on.</p>
+        </article>
+
+        <article class="sect" id="multi">
+          <h2>Multi-Instance · $9.99</h2>
+          <p>Many Companions, and two surfaces at once. One purchase covers your devices on the same Apple Account.</p>
+          <ul class="list">
+            <li><strong>Save Server</strong> keeps each Companion in the Servers list. Star one to connect to it first.</li>
+            <li><strong>Switch</strong> by tapping the name at the top of the Surface screen. Pick a saved server or a Companion on your network.</li>
+            <li><strong>Second surface</strong> on iPad, or an open iPhone Duo: two surfaces at once, each with its own Companion and page arrows. ✕ closes the second one.</li>
+            <li><strong>Biggest keys, automatically.</strong> The two surfaces sit top and bottom or side by side, whichever gives bigger keys.</li>
+            <li><strong>In Companion</strong> each side is listed as its own surface. Two sides on one Companion is fine.</li>
+            <li><strong>Restore Purchases</strong> is in Settings › Purchases.</li>
+          </ul>
+          <p class="tip">The name at the top of each surface is your saved name for that address, else the name Companion gives itself on the network, else its address.</p>
+        </article>
+
+        <article class="sect" id="siri">
+          <h2>Siri, Shortcuts and the Action button</h2>
+          <p>Press a Companion key without opening the app. Part of Multi-Instance.</p>
+          <ul class="list">
+            <li>In the <strong>Shortcuts</strong> app add <strong>Press Companion Button</strong> and pick the page, row and column. Row and column start at 0, as Companion shows.</li>
+            <li>Or say <strong>"Press a button in Surface Remote"</strong>.</li>
+            <li>On iPhone 15 Pro and later, put the shortcut on the <strong>Action button</strong>.</li>
+            <li>Needs Companion 5 with Satellite subscriptions on.</li>
+          </ul>
+        </article>
+
+        <article class="sect" id="settings">
+          <h2>Settings</h2>
+          <p>Tap the gear.</p>
+          <ul class="list">
+            <li><strong>Rows and Columns</strong> set the grid. Default 4 × 8.</li>
+            <li><strong>Artwork</strong> Off shows text and colour only, and is fastest. 72 or 96 shows Companion's button pictures.</li>
+            <li><strong>Text Size</strong> makes labels bigger or smaller.</li>
+            <li><strong>Press feedback</strong> and <strong>Haptic on press</strong> turn the press flash and tap on or off.</li>
+            <li><strong>Auto reconnect</strong> comes back by itself if Companion restarts.</li>
+            <li><strong>Keep screen awake</strong> while connected stops the phone locking mid-show.</li>
+            <li><strong>Theme:</strong> System, Light or Dark.</li>
+            <li><strong>Request a feature:</strong> type your idea and tap Send. Mail opens with it filled in.</li>
+            <li><strong>Diagnostics</strong> shows server, latency, reconnects, versions and uptime. <strong>Share Log</strong> sends the connection log.</li>
+          </ul>
+        </article>
+
+        <article class="sect" id="trouble">
+          <h2>Troubleshooting</h2>
+          <ul class="list">
+            <li><strong>Stuck on Connecting or Offline?</strong> Check iOS Settings › Privacy &amp; Security › Local Network. Surface Remote must be on.</li>
+            <li><strong>Wrong port.</strong> Use the WebSocket port (<code>16623</code>), not the TCP port (<code>16622</code>).</li>
+            <li><strong>Same network.</strong> Phone and Companion computer must be on the same network. Guest Wi-Fi often blocks devices from seeing each other.</li>
+            <li><strong>Firewall.</strong> Allow Companion through the computer's firewall.</li>
+            <li><strong>Companion closed or restarted.</strong> The status reads Offline. With Auto reconnect on, it comes back Online when Companion does.</li>
+            <li><strong>Buttons slow to update?</strong> Set Artwork to Off.</li>
+            <li><strong>Up and Down show no picture?</strong> With Artwork off they show as text labels. That is expected.</li>
+            <li><strong>Saved servers gone?</strong> They are kept on the device. Buy or restore Multi-Instance to see them again.</li>
+            <li><strong>A PIN pad covers the keys?</strong> Companion's PIN lock is on. Type the PIN on the app's keypad.</li>
+            <li><strong>Need help?</strong> Settings › Diagnostics › Share Log, then email it to appstoresupportwithasmile@icloud.com.</li>
+          </ul>
+        </article>
+
+        <article class="sect" id="privacy">
+          <h2>Privacy</h2>
+          <p>No account. Nothing collected. The app talks only to the Companion you use. Saved servers stay on your device. The camera is used only to scan an Operator QR code, on the device. <a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy policy</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://apps.apple.com/us/app/surface-remote-for-companion/id6773176254">App Store</a>
+        <a href="../">Overview</a>
+        <a href="../android-beta/">Android beta</a>
+        <a href="https://legal.mytombrown.com/satellite-surface-remote/privacy/">Privacy</a>
+        <a href="mailto:appstoresupportwithasmile@icloud.com">Support</a>
+        <a href="../../">All apps</a>
+      </nav>
+      <p>Support: appstoresupportwithasmile@icloud.com. Surface Remote is not affiliated with, endorsed by or sponsored by Bitfocus. Companion is a product of Bitfocus AS.</p>
+    </div>
+  </footer>
+</body>
+</html>
