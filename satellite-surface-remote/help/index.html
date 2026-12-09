@@ -36,7 +36,7 @@
   <main>
     <section class="hero" style="padding-bottom:40px">
       <div class="wrap" style="display:block">
-        <p class="kicker">Help and setup · Version 1.2</p>
+        <p class="kicker">Help and setup · Version 1.1.5</p>
         <h1>Set up Surface Remote.</h1>
         <p class="lede">Connect your iPhone or iPad to Bitfocus Companion, then everything else the app does. On your home screen it is called Surface Remote.</p>
         <nav class="toc" aria-label="On this page">
@@ -46,9 +46,6 @@
           <a href="#operator">Operator mode</a>
           <a href="#multi">Multi-Instance</a>
           <a href="#siri">Siri and Shortcuts</a>
-          <a href="#button">Control Center and widget</a>
-          <a href="#watch">Apple Watch</a>
-          <a href="#icloud">iCloud sync</a>
           <a href="#settings">Settings</a>
           <a href="#trouble">Troubleshooting</a>
           <a href="#privacy">Privacy</a>
@@ -69,7 +66,6 @@
             <li><strong>Not listed?</strong> Type the computer's address in Host (Companion's launcher window shows it, for example 192.168.1.50) and the port in Port. Tap Connect.</li>
           </ol>
           <p class="tip">The app remembers your connection and connects to it when it opens. Turn off Auto-connect in Settings to stop that.</p>
-          <p class="tip"><strong>No Companion yet?</strong> Tap <strong>Try a demo</strong> on the Connect screen. A pretend Companion with Cameras, Graphics and Audio pages runs inside the app, no network needed. <strong>Leave</strong> takes you back; your settings are untouched.</p>
         </article>
 
         <article class="sect" id="buttons">
@@ -108,7 +104,6 @@
             <li><strong>Revoke</strong> in the same Share sheet. Their keys go within seconds.</li>
           </ol>
           <p class="tip">One-time setup: in Companion, add a custom variable named <code>surfaceremote_roles</code>. The app tells you if it is missing. Companion's HTTP API must be on.</p>
-          <p><strong>Show settings.</strong> In the Share sheet, add Companion custom variables to the role: a switch, a list, text or a number. The crew phone can change them; Companion reads the new value. Revoke removes them. Adding them is part of Multi-Instance; the crew phone needs no purchase. The variable must already exist in Companion.</p>
         </article>
 
         <article class="sect" id="multi">
@@ -133,36 +128,6 @@
             <li>Or say <strong>"Press a button in Surface Remote"</strong>.</li>
             <li>On iPhone 15 Pro and later, put the shortcut on the <strong>Action button</strong>.</li>
             <li>Needs Companion 5 with Satellite subscriptions on.</li>
-          </ul>
-        </article>
-
-        <article class="sect" id="button">
-          <h2>Control Center, Lock Screen and widget</h2>
-          <p>One tap presses a Companion key with the app closed. Part of Multi-Instance. Needs iOS 18.</p>
-          <ul class="list">
-            <li><strong>Control Center or Lock Screen:</strong> edit Control Center (or the Lock Screen), add <strong>Companion Button</strong>, then pick the Companion, page, row and column.</li>
-            <li><strong>Home Screen:</strong> add the <strong>Surface Remote</strong> widget and pick the same.</li>
-            <li>The press is the same as Siri's. Needs Companion 5 with Satellite subscriptions on.</li>
-          </ul>
-        </article>
-
-        <article class="sect" id="watch">
-          <h2>Apple Watch</h2>
-          <p>Your Dashboard keys on your wrist. Part of Multi-Instance.</p>
-          <ul class="list">
-            <li>Open Surface Remote on the Watch. It shows the Dashboard of the Companion your iPhone used last, four keys a page, live.</li>
-            <li>Tap a key to press it. The Watch asks your iPhone, and the iPhone presses it, so keep the iPhone nearby.</li>
-          </ul>
-        </article>
-
-        <article class="sect" id="icloud">
-          <h2>iCloud sync</h2>
-          <p>Your setup follows your Apple Account to your other iPhone or iPad.</p>
-          <ul class="list">
-            <li>Saved Companions, Dashboards and the surface layout (rows and columns) sync.</li>
-            <li>The address you are connected to and the surface name stay on each device.</li>
-            <li>A device that is connected redraws once when the layout changes on another.</li>
-            <li>Both devices must be signed in to the same Apple Account.</li>
           </ul>
         </article>
 
