@@ -3,95 +3,269 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SRT Stream Tester sends or receives an SRT stream as caller or listener and shows round-trip time, throughput, loss, retransmits and drops live.">
-  <title>SRT Stream Tester | Test an SRT link on iPhone, iPad or Mac</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <title>SRT Tester — test and monitor SRT streams on iPhone, iPad and Mac</title>
+  <meta name="description" content="SRT Tester connects to an SRT stream, or waits for one to call in, and tells you what is going on: a plain-words checklist, live round-trip time, loss and bitrate, and what is inside the stream. Free on the App Store.">
+  <link rel="canonical" href="https://mytombrown.com/srt-stream-tester/">
+  <meta name="apple-itunes-app" content="app-id=6823806484">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mytombrown.com">
+  <meta property="og:title" content="SRT Tester">
+  <meta property="og:description" content="See what your SRT feed is doing. Free on iPhone, iPad and Mac.">
+  <meta property="og:url" content="https://mytombrown.com/srt-stream-tester/">
+  <meta property="og:image" content="https://mytombrown.com/srt-stream-tester/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a1020">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/srt-stream-tester-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="srt.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SRT Tester",
+    "operatingSystem": "iOS, iPadOS, macOS",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Connects to an SRT stream, or waits for one to call in, and shows the link's health and what is inside the stream.",
+    "url": "https://mytombrown.com/srt-stream-tester/",
+    "downloadUrl": "https://apps.apple.com/app/id6823806484",
+    "installUrl": "https://apps.apple.com/app/id6823806484",
+    "image": "https://mytombrown.com/srt-stream-tester/media/og.jpg",
+    "offers": [
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "SRT Tester" },
+      { "@type": "Offer", "price": "4.99", "priceCurrency": "USD", "name": "SRT Tester Pro, monthly" },
+      { "@type": "Offer", "price": "119.99", "priceCurrency": "USD", "name": "SRT Tester Pro, one time" }
+    ],
+    "author": { "@type": "Person", "name": "Tom Brown", "url": "https://mytombrown.com/" }
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="mytombrown.com home">
-      <img class="brand-icon" src="/assets/squishy-math-192.png" alt="" width="44" height="44">
-      <span>mytombrown.com</span>
-    </a>
-    <nav aria-label="Apps">
-      <a href="/">Home</a>
-      <a href="/squishy-math/">Squishy Math</a>
-      <a href="/squishy-words/">Squishy Words</a>
-      <a href="/team-assist/">Team Assist</a>
-      <a href="/srt-stream-tester/" aria-current="page">SRT Stream Tester</a>
-      <a href="/family-dinner-plans/">Family Dinner Plans</a>
-      <a href="/satellite-surface-remote/">Surface Remote</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="./"><img src="../assets/srt-stream-tester-192.png" alt="" width="34" height="34">SRT Tester</a>
+      <nav class="links" aria-label="SRT Tester">
+        <a href="#features">Features</a>
+        <a class="wide" href="#screens">Screens</a>
+        <a href="#video">Video</a>
+        <a class="wide" href="#pricing">Pricing</a>
+        <a href="https://help.mytombrown.com/srtstreamtester/">Help</a>
+      </nav>
+      <a class="get" href="https://apps.apple.com/app/id6823806484">Get the app</a>
+    </div>
   </header>
 
   <main>
-    <section class="hero with-icon">
-      <img class="hero-icon" src="/assets/srt-stream-tester-192.png" alt="" width="120" height="120">
-      <div>
-        <p class="eyebrow">Video · iPhone · iPad · Mac</p>
-        <h1>SRT Stream Tester</h1>
-        <p class="lede">Send or receive an SRT stream and watch the link's health live. Caller or listener, either direction.</p>
-        <div class="actions">
-          <span class="status dev">In development</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" id="how-it-works">
-      <p class="eyebrow">How to use it</p>
-      <h2>Set up, connect, read the numbers.</h2>
-      <ol class="steps">
-        <li><strong>Pick the handshake.</strong> Caller dials out to a listener. Listener waits for a caller.</li>
-        <li><strong>Pick the direction.</strong> Receive plays the incoming stream. Send pushes the camera and microphone.</li>
-        <li><strong>Enter the endpoint.</strong> Host and port for a caller. Port only for a listener.</li>
-        <li><strong>Set the options.</strong> Latency in ms, an optional passphrase, an optional stream ID.</li>
-        <li><strong>Connect.</strong> The video plays, the stats start, the event log fills in.</li>
-        <li><strong>Read the health line.</strong> One verdict on loss, latency versus round-trip time, and passphrase mismatch.</li>
-      </ol>
-    </section>
-
-    <section class="block">
-      <div class="two-col">
+    <section class="hero">
+      <div class="wrap">
         <div>
-          <p class="eyebrow">What it measures</p>
-          <h2>Live link diagnostics, once a second.</h2>
-          <ul class="big-list">
-            <li><strong>Round-trip time</strong> and <strong>throughput</strong>, with charts.</li>
-            <li><strong>Link bandwidth</strong> estimate.</li>
-            <li><strong>Packet loss, retransmits, drops</strong> that arrived too late.</li>
-            <li><strong>Undecrypted packets</strong>, which means the passphrase does not match.</li>
-            <li><strong>Buffer levels</strong> and an event log you can copy.</li>
+          <p class="kicker">For encoders, servers and contribution feeds</p>
+          <h1>See what your SRT feed is doing.</h1>
+          <p class="lede">Connect to an SRT stream, or let one call in. SRT Tester tells you in one line if the link is healthy, and in plain words what to fix when it is not.</p>
+          <div class="cta">
+            <a class="badge" href="https://apps.apple.com/app/id6823806484" aria-label="Download SRT Tester on the App Store">
+              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="162" height="54">
+            </a>
+            <a class="ghost" href="#video">Watch it test a feed</a>
+          </div>
+          <ul class="facts">
+            <li>Free, no ads</li>
+            <li>iPhone, iPad and Mac</li>
+            <li>No account</li>
+            <li>No tracking</li>
           </ul>
         </div>
-        <div>
-          <p class="eyebrow">Works with</p>
-          <h2>Anything that speaks SRT.</h2>
-          <ul class="big-list">
-            <li><strong>OBS, ffmpeg, MediaMTX</strong>, hardware encoders and decoders.</li>
-            <li><strong>Receive:</strong> MPEG-TS with H.264 or HEVC video and AAC audio, hardware decoded.</li>
-            <li><strong>Send:</strong> camera and microphone as H.264, 480p to 1080p, 1 to 12 Mb/s.</li>
-            <li><strong>Passphrase</strong> (AES) and stream ID supported.</li>
-            <li><strong>iPad and Mac</strong> show setup in a sidebar with video, stats, charts and the log beside it.</li>
-          </ul>
+        <div class="stage">
+          <div class="glow"></div>
+          <div class="art"><img src="media/hero.jpg" alt="SRT Tester on three iPhones: link numbers, SCTE-35 ad cues, and the Simple checklist saying everything looks good" width="2000" height="1125"></div>
         </div>
       </div>
     </section>
 
-    <section class="contact-band">
-      <div>
-        <p class="eyebrow">Questions?</p>
-        <h2>Email support</h2>
+    <section class="band" id="features">
+      <div class="wrap">
+        <div class="head">
+          <h2>Check a feed before you go live.</h2>
+          <p>An encoder, a server or a contribution link. Point it at SRT Tester and read the answer.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="key" style="background:var(--green);color:var(--green)"><svg viewBox="0 0 24 24"><path d="M4 7l2 2 4-4M4 17l2 2 4-4M13 7h7M13 17h7"/></svg></div>
+            <h3>Simple mode<span class="tag free">Free</span></h3>
+            <p>A checklist: connected, picture, smooth, sound, sync, captions, ad cues, network. Tap a cross for the fix.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--blue);color:var(--blue)"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 4-7 5 9"/></svg></div>
+            <h3>Engineering mode<span class="tag free">Free</span></h3>
+            <p>Round-trip time, throughput, bandwidth, loss, retransmits and drops, every second, with charts.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--teal);color:var(--teal)"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 14 0M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="12" r="1"/><path d="M12 13v8"/></svg></div>
+            <h3>Caller or Listener<span class="tag free">Free</span></h3>
+            <p>Dial out, or wait on a port and hand the other side the link. Point OBS or ffmpeg at it.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--violet);color:var(--violet)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></div>
+            <h3>Receive or send<span class="tag free">Free</span></h3>
+            <p>Watch the stream with sound, or send your camera and mic as a test source.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--amber);color:var(--amber)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+            <h3>See inside the stream<span class="tag free">Free</span></h3>
+            <p>Codec, resolution, frame rate, bitrate, keyframes, audio tracks, and transport counters.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--sky);color:var(--sky)"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+            <h3>Passphrase and stream ID<span class="tag free">Free</span></h3>
+            <p>AES passphrase and stream ID in both modes. Spots a wrong passphrase for you.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--green);color:var(--green)"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg></div>
+            <h3>Saved connections<span class="tag free">Free</span></h3>
+            <p>Name a connection once. It follows you to your iPhone, iPad and Mac through iCloud.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--pink);color:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg></div>
+            <h3>Captions on the picture<span class="tag">Pro</span></h3>
+            <p>CEA-608 and 708 captions drawn on the video. Free tells you they are there.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--red);color:var(--red)"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div>
+            <h3>SCTE-35 ad cues<span class="tag">Pro</span></h3>
+            <p>Every cue in plain words, how far ahead of the video it lands, and the setting to fix.</p>
+          </article>
+        </div>
       </div>
-      <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+    </section>
+
+    <section class="band alt" id="screens">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <h2>Built for the hour before air.</h2>
+            <ul class="points">
+              <li><strong>One health line.</strong> Good, or what is wrong.</li>
+              <li><strong>Plain words.</strong> Tap any number (hover on the Mac) to learn what it means.</li>
+              <li><strong>Paste a link.</strong> An srt:// link fills in every field.</li>
+              <li><strong>Listens again.</strong> When a caller leaves, it waits on the same port.</li>
+              <li><strong>Tests that grade themselves.</strong> Send a test cue and see it pass. (Pro)</li>
+            </ul>
+          </div>
+          <div class="stage">
+            <div class="glow"></div>
+            <div class="device mac"><img src="media/mac-listener.jpg" alt="SRT Tester on a Mac as Listener: color bars playing, link healthy, round-trip and throughput charts, ad cues in the event log" width="1280" height="900" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="head" style="margin-top:clamp(56px,8vw,96px)">
+          <h2>See the screens.</h2>
+        </div>
+        <div class="reel" id="reel">
+          <figure><div class="device mac"><img src="media/mac-listener.jpg" alt="Mac: receiving as Listener with live link numbers" width="1280" height="900" loading="lazy"></div><figcaption><b>Listener</b>The other side calls in. Numbers start at once.</figcaption></figure>
+          <figure><div class="device mac"><img src="media/mac-scte.jpg" alt="Mac: SCTE-35 ad cues listed with timing" width="1280" height="900" loading="lazy"></div><figcaption><b>Ad cues</b>Each cue in plain words, with its timing.</figcaption></figure>
+          <figure><div class="art"><img src="media/hero.jpg" alt="Three iPhones: Engineering numbers, ad cues, Simple checklist" width="2000" height="1125" loading="lazy"></div><figcaption><b>iPhone</b>Simple or Engineering, your pick.</figcaption></figure>
+        </div>
+        <div class="reelnav"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div>
+      </div>
+    </section>
+
+    <section class="band" id="video">
+      <div class="wrap">
+        <div class="head">
+          <h2>Watch it test a feed.</h2>
+          <p>Recorded in the app, on a live SRT stream.</p>
+        </div>
+        <div class="videos three">
+          <div style="display:grid;gap:22px">
+            <figure>
+              <div class="device mac"><video src="media/mac-demo.mp4" poster="media/mac-demo-poster.jpg" controls playsinline preload="none" aria-label="SRT Tester on a Mac testing a stream"></video></div>
+              <figcaption>On the Mac.</figcaption>
+            </figure>
+            <figure>
+              <div class="device pad"><video src="media/ipad-demo.mp4" poster="media/ipad-demo-poster.jpg" controls playsinline preload="none" aria-label="SRT Tester on an iPad testing a stream"></video></div>
+              <figcaption>On iPad.</figcaption>
+            </figure>
+          </div>
+          <figure>
+            <div class="device phone tall"><video src="media/iphone-demo.mp4" poster="media/iphone-demo-poster.jpg" controls playsinline preload="none" aria-label="SRT Tester on an iPhone testing a stream"></video></div>
+            <figcaption style="text-align:center">On iPhone.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="pricing">
+      <div class="wrap">
+        <div class="head">
+          <h2>Free. Pro when you need the details.</h2>
+          <p>No ads, no account, no tracking.</p>
+        </div>
+        <div class="price">
+          <div class="plan">
+            <h3>SRT Tester</h3>
+            <p class="amt">Free</p>
+            <p class="muted">Everything to test a link.</p>
+            <ul>
+              <li>Simple checklist and Engineering numbers</li>
+              <li>Caller and Listener, receive and send</li>
+              <li>Stream inspector and A/V sync</li>
+              <li>Tells you captions and ad cues are there</li>
+            </ul>
+          </div>
+          <div class="plan pro">
+            <h3>SRT Tester Pro</h3>
+            <p class="amt">$4.99<span class="muted" style="font-size:1rem;font-weight:600"> a month</span></p>
+            <p class="muted">Or $119.99 one time. Both unlock the same Pro.</p>
+            <ul>
+              <li>Captions drawn on the picture</li>
+              <li>Every SCTE-35 cue in plain words, with timing</li>
+              <li>A verdict that names the setting to fix</li>
+              <li>Send test cues and run self-grading tests</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:18px;font-size:15px">The monthly plan renews each month until you cancel. Cancel any time in your Apple Account, at least 24 hours before it renews.</p>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="wrap">
+        <div class="head"><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>What does it work with?</summary><p>Anything that speaks SRT: OBS, ffmpeg, MediaMTX, hardware encoders and decoders. It plays MPEG-TS with H.264 or HEVC video and AAC audio.</p></details>
+          <details><summary>Caller or Listener — which am I?</summary><p>If someone gave you an address to connect to, you are the Caller. If you want the other side to connect to you, pick Listener and give them the link the app shows.</p></details>
+          <details><summary>Is it free?</summary><p>Yes. Every link number, the stream inspector, A/V sync, Caller and Listener are free. Pro adds captions on the picture and SCTE-35 details.</p></details>
+          <details><summary>What does it collect?</summary><p>Nothing. No account, no ads, no tracking. The app only connects to the address you enter. <a href="https://legal.mytombrown.com/srt-stream-tester/privacy/">Privacy policy</a>.</p></details>
+        </div>
+        <p style="margin-top:28px"><a class="btn light" href="https://help.mytombrown.com/srtstreamtester/">Read the full help and setup guide</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Thomas M Brown.</p>
-    <p><a href="https://legal.mytombrown.com/srt-stream-tester/privacy/">Privacy</a> · <a href="https://legal.mytombrown.com/terms/">Terms</a> · <a href="https://help.mytombrown.com/srtstreamtester/">SRT Stream Tester help</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://apps.apple.com/app/id6823806484">App Store</a>
+        <a href="https://help.mytombrown.com/srtstreamtester/">Help</a>
+        <a href="https://legal.mytombrown.com/srt-stream-tester/privacy/">Privacy</a>
+        <a href="https://legal.mytombrown.com/srt-stream-tester/support/">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+        <a href="../">All apps</a>
+      </nav>
+      <p>© 2026 Thomas M Brown. Support: appstoresupportwithasmile@icloud.com.</p>
+    </div>
   </footer>
+  <script>
+  {
+    const reel = document.getElementById('reel');
+    const step = dir => reel.scrollBy({ left: dir * reel.clientWidth * 0.8, behavior: 'smooth' });
+    document.getElementById('prev').addEventListener('click', () => step(-1));
+    document.getElementById('next').addEventListener('click', () => step(1));
+  }
+  </script>
 </body>
 </html>
