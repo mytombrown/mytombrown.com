@@ -3,91 +3,257 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Overlay Studio: make broadcast graphics on your Mac and put them on air in OBS, vMix or any browser source. Free on the Mac App Store. How to use it.">
-  <title>Overlay Studio | How to use it</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <title>Overlay Studio — lower thirds and live graphics for OBS and vMix, on your Mac</title>
+  <meta name="description" content="Overlay Studio makes broadcast graphics on your Mac and puts them on air from a simple button board. Works with OBS, vMix and any browser source. Free on the Mac App Store, no ads.">
+  <link rel="canonical" href="https://mytombrown.com/overlay-studio/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mytombrown.com">
+  <meta property="og:title" content="Overlay Studio">
+  <meta property="og:description" content="Make lower thirds on your Mac and put them on air. Free on the Mac App Store.">
+  <meta property="og:url" content="https://mytombrown.com/overlay-studio/">
+  <meta property="og:image" content="https://mytombrown.com/overlay-studio/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#121014">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/overlay-studio-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="os.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Overlay Studio",
+    "operatingSystem": "macOS 14 or later",
+    "applicationCategory": "MultimediaApplication",
+    "description": "Make broadcast graphics on your Mac and put them on air from a simple button board. Works with OBS, vMix and any browser source.",
+    "url": "https://mytombrown.com/overlay-studio/",
+    "downloadUrl": "https://apps.apple.com/app/id6831270443",
+    "installUrl": "https://apps.apple.com/app/id6831270443",
+    "image": "https://mytombrown.com/overlay-studio/media/og.jpg",
+    "screenshot": [
+      "https://mytombrown.com/overlay-studio/media/1-play.jpg",
+      "https://mytombrown.com/overlay-studio/media/3-create.jpg"
+    ],
+    "offers": [ { "@type": "Offer", "price": "0", "priceCurrency": "USD", "name": "Overlay Studio" } ],
+    "author": { "@type": "Person", "name": "Tom Brown", "url": "https://mytombrown.com/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What do I need to use Overlay Studio?", "acceptedAnswer": { "@type": "Answer", "text": "A Mac with macOS 14 or later, and a streaming or switching tool that takes a browser source, such as OBS or vMix." } },
+      { "@type": "Question", "name": "Is Overlay Studio free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Free on the Mac App Store, with no ads and no account." } },
+      { "@type": "Question", "name": "Can I use my Photoshop designs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Import a layered Photoshop file and each layer comes in as its own piece you can edit." } },
+      { "@type": "Question", "name": "Can someone outside my network see the feed?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. One switch shares a feed link that works outside your own network." } }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="mytombrown.com home">
-      <img class="brand-icon" src="/assets/overlay-studio-192.png" alt="" width="44" height="44">
-      <span>mytombrown.com</span>
-    </a>
-    <nav aria-label="Apps">
-      <a href="/">Home</a>
-      <a href="/squishy-math/">Squishy Math</a>
-      <a href="/pips-arcade/">Pip's Arcade</a>
-      <a href="/squishy-words/">Squishy Words</a>
-      <a href="/team-assist/">Team Assist</a>
-      <a href="/srt-stream-tester/">SRT Stream Tester</a>
-      <a href="/family-dinner-plans/">Family Dinner Plans</a>
-      <a href="/satellite-surface-remote/">Surface Remote</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="./"><img src="../assets/overlay-studio-192.png" alt="" width="34" height="34">Overlay Studio</a>
+      <nav class="links" aria-label="Overlay Studio">
+        <a href="#features">Features</a>
+        <a class="wide" href="#screens">Screens</a>
+        <a href="#video">Video</a>
+        <a href="#how">How it works</a>
+        <a href="https://help.mytombrown.com/overlaystudio/">Help</a>
+      </nav>
+      <a class="get" href="https://apps.apple.com/app/id6831270443">Get the app</a>
+    </div>
   </header>
 
   <main>
-    <section class="hero with-icon">
-      <img class="hero-icon" src="/assets/overlay-studio-192.png" alt="" width="120" height="120">
-      <div>
-        <p class="eyebrow">Live graphics · Mac</p>
-        <h1>Overlay Studio</h1>
-        <p class="lede">Make broadcast graphics on your Mac and put them on air from a simple button board. Your graphics show up in OBS, vMix or any tool with a browser source.</p>
-        <p><a href="https://apps.apple.com/app/id6831270443">Get it free on the Mac App Store</a></p>
-      </div>
-    </section>
-
-    <section class="block" id="how-to-use">
-      <p class="eyebrow">How to use it</p>
-      <h2>Build it. Type it. Take it.</h2>
-      <ol class="steps">
-        <li><strong>Make a template:</strong> build a lower third on a blank canvas, or import a layered Photoshop file.</li>
-        <li><strong>Open Play</strong> and add the template to your button board.</li>
-        <li><strong>Type the names.</strong> Spell check is built in.</li>
-        <li><strong>Press Take</strong> (or Space) to put it on air. Press Out to take it off.</li>
-        <li><strong>Add the Program link</strong> from Feed links to OBS or vMix as a browser source.</li>
-      </ol>
-    </section>
-
-    <section class="block">
-      <div class="two-col">
+    <section class="hero">
+      <div class="wrap">
         <div>
-          <p class="eyebrow">What you can build</p>
-          <h2>Graphics that look on-air.</h2>
-          <ul class="big-list">
-            <li><strong>Text, shapes, shadows, outlines and glow.</strong></li>
-            <li><strong>PNG images</strong> with transparency.</li>
-            <li><strong>Photoshop import,</strong> layer by layer.</li>
-            <li><strong>In and Out transitions</strong> for each template.</li>
+          <p class="kicker">For OBS, vMix and any browser source</p>
+          <h1>Broadcast graphics, made and played on your Mac.</h1>
+          <p class="lede">Build a lower third, type the names, press Take. Overlay Studio puts it on air in your stream, with Preview and Program side by side.</p>
+          <div class="cta">
+            <a class="badge" href="https://apps.apple.com/app/id6831270443" aria-label="Download Overlay Studio on the Mac App Store">
+              <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-mac-app-store/black/en-us" alt="Download on the Mac App Store" width="165" height="40">
+            </a>
+            <a class="ghost" href="#video">Watch it run a show</a>
+          </div>
+          <ul class="facts">
+            <li>Free, no ads</li>
+            <li>Mac</li>
+            <li>No account</li>
+            <li>Nothing collected</li>
           </ul>
         </div>
-        <div>
-          <p class="eyebrow">Running a show</p>
-          <h2>Preview and Program.</h2>
-          <ul class="big-list">
-            <li><strong>Preview and Program</strong> side by side.</li>
-            <li><strong>16:9 or 9:16 vertical.</strong></li>
-            <li><strong>One switch</strong> to share a feed outside your network.</li>
-          </ul>
+        <div class="stage">
+          <div class="glow"></div>
+          <div class="device mac">
+            <video src="media/demo.mp4" poster="media/demo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Overlay Studio typing a name into a lower third and putting it on air"></video>
+          </div>
         </div>
       </div>
-      <div class="note"><p>Privacy policy: <a href="https://legal.mytombrown.com/overlay-studio/privacy/">legal.mytombrown.com/overlay-studio/privacy</a> · Help: <a href="https://help.mytombrown.com/overlaystudio/">help.mytombrown.com/overlaystudio</a></p></div>
     </section>
 
-    <section class="contact-band">
-      <div>
-        <p class="eyebrow">Questions?</p>
-        <h2>Email support</h2>
+    <section class="band" id="features">
+      <div class="wrap">
+        <div class="head">
+          <h2>Everything a lower third needs.</h2>
+          <p>Make the template once. On show day, only type and take.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="key" style="background:var(--red);color:var(--red)"><svg viewBox="0 0 24 24"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg></div>
+            <h3>Text, shapes and effects</h3>
+            <p>Text, shapes, shadows, outlines and glow on a blank canvas.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--pink);color:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div>
+            <h3>PNG images</h3>
+            <p>Logos and art with transparency, right on the template.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--blue);color:var(--blue)"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+            <h3>Photoshop import</h3>
+            <p>Bring in a layered Photoshop file. Every layer stays its own piece.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--amber);color:var(--amber)"><svg viewBox="0 0 24 24"><path d="M4 12h12M12 6l6 6-6 6"/></svg></div>
+            <h3>In and Out transitions</h3>
+            <p>Each template comes in and goes out its own way.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--red);color:var(--red)"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="9" height="12" rx="1.5"/><rect x="13" y="6" width="9" height="12" rx="1.5"/></svg></div>
+            <h3>Preview and Program</h3>
+            <p>See what is next beside what is on air. Take puts it up, Out takes it down.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--green);color:var(--green)"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M15 17l2 2 4-4"/></svg></div>
+            <h3>Spell check</h3>
+            <p>Type the names on the button board. Spelling is checked as you go.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--violet);color:var(--violet)"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="9" rx="1.5"/><rect x="17" y="3" width="5" height="18" rx="1.5"/></svg></div>
+            <h3>16:9 or 9:16 vertical</h3>
+            <p>Graphics for a wide show or a vertical one.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--teal);color:var(--teal)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+            <h3>Share outside your network</h3>
+            <p>One switch gives a feed link that works from anywhere.</p>
+          </article>
+          <article class="feature">
+            <div class="key" style="background:var(--pink);color:var(--pink)"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></div>
+            <h3>Request a feature</h3>
+            <p>Click it at the top of the window. Your idea goes straight to the developer.</p>
+          </article>
+        </div>
       </div>
-      <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+    </section>
+
+    <section class="band alt" id="screens">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <h2>Two rooms: Create and Play.</h2>
+            <ul class="points">
+              <li><strong>Create</strong> is where templates are made. Nothing there ever reaches air.</li>
+              <li><strong>Play</strong> is the show. A button for each name, Take and Out.</li>
+              <li><strong>On air stays put.</strong> A graphic holds what it had at Take until you take again.</li>
+              <li><strong>Space bar takes.</strong> Hands stay on the keyboard.</li>
+            </ul>
+          </div>
+          <div class="stage">
+            <div class="glow"></div>
+            <div class="device mac"><img src="media/3-create.jpg" alt="Create: a lower third template on a blank canvas with Text, Shape, Image, Layers and In and Out tools" width="1440" height="900" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="head" style="margin-top:clamp(56px,8vw,96px)">
+          <h2>See the screens.</h2>
+        </div>
+        <div class="reel" id="reel">
+          <figure><div class="device mac"><img src="media/1-play.jpg" alt="Play: Preview and Program side by side, a button board of names below" width="1440" height="900" loading="lazy"></div><figcaption><b>Play</b>Preview and Program, side by side.</figcaption></figure>
+          <figure><div class="device mac"><img src="media/2-play-next.jpg" alt="Play with the next name ready in Preview" width="1440" height="900" loading="lazy"></div><figcaption><b>Next up</b>Line up the next name while one is on air.</figcaption></figure>
+          <figure><div class="device mac"><img src="media/3-create.jpg" alt="Create: editing a lower third template" width="1440" height="900" loading="lazy"></div><figcaption><b>Create</b>Build a template on a blank canvas.</figcaption></figure>
+        </div>
+        <div class="reelnav"><button type="button" id="prev" aria-label="Previous screen">‹</button><button type="button" id="next" aria-label="Next screen">›</button></div>
+      </div>
+    </section>
+
+    <section class="band" id="video">
+      <div class="wrap">
+        <div class="head">
+          <h2>Watch it run a show.</h2>
+          <p>Recorded in the app: a template, the names, Take.</p>
+        </div>
+        <div class="videos" style="grid-template-columns:minmax(0,1fr)">
+          <figure>
+            <div class="device mac"><video src="media/demo.mp4" poster="media/demo-poster.jpg" controls playsinline preload="none" aria-label="Overlay Studio running a show"></video></div>
+            <figcaption>Build it, type it, take it.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="how">
+      <div class="wrap">
+        <div class="head">
+          <h2>On air in five steps.</h2>
+          <p>Free. No ads, no subscription, no account.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Make a template:</strong> build a lower third on a blank canvas, or import a layered Photoshop file.</li>
+          <li><strong>Open Play</strong> and add the template to your button board.</li>
+          <li><strong>Type the names.</strong> Spell check is built in.</li>
+          <li><strong>Press Take</strong> (or Space) to put it on air. Press Out to take it off.</li>
+          <li><strong>Add the Program link</strong> from Feed links to OBS or vMix as a browser source.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="wrap">
+        <div class="head"><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>What do I need?</summary><p>A Mac with macOS 14 or later, and a tool that takes a browser source, such as OBS or vMix.</p></details>
+          <details><summary>Is it really free?</summary><p>Yes. No ads, no account, no subscription.</p></details>
+          <details><summary>Can I use my Photoshop designs?</summary><p>Yes. Import a layered Photoshop file and each layer comes in as its own piece you can edit.</p></details>
+          <details><summary>Can someone outside my network see the feed?</summary><p>Yes. One switch shares a feed link that works outside your own network.</p></details>
+          <details><summary>What does it collect?</summary><p>Nothing. No account, no analytics. <a href="https://legal.mytombrown.com/overlay-studio/privacy/">Privacy policy</a>.</p></details>
+        </div>
+        <p style="margin-top:28px"><a class="btn light" href="https://help.mytombrown.com/overlaystudio/">Read the full help and setup guide</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Thomas M Brown.</p>
-    <p><a href="https://legal.mytombrown.com/overlay-studio/privacy/">Privacy</a> · <a href="https://legal.mytombrown.com/terms/">Terms</a> · <a href="https://help.mytombrown.com/overlaystudio/">Overlay Studio help</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://apps.apple.com/app/id6831270443">Mac App Store</a>
+        <a href="https://help.mytombrown.com/overlaystudio/">Help</a>
+        <a href="https://legal.mytombrown.com/overlay-studio/privacy/">Privacy</a>
+        <a href="https://legal.mytombrown.com/terms/">Terms</a>
+        <a href="mailto:appstoresupportwithasmile@icloud.com">Support</a>
+        <a href="../">All apps</a>
+      </nav>
+      <p>© 2026 Thomas M Brown. Support: appstoresupportwithasmile@icloud.com. OBS and vMix are products of their own makers; Overlay Studio is not affiliated with them.</p>
+    </div>
   </footer>
+  <script>
+  {
+    const reel = document.getElementById('reel');
+    const step = dir => reel.scrollBy({ left: dir * reel.clientWidth * 0.8, behavior: 'smooth' });
+    document.getElementById('prev').addEventListener('click', () => step(-1));
+    document.getElementById('next').addEventListener('click', () => step(1));
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    }
+  }
+  </script>
 </body>
 </html>
