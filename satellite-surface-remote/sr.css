@@ -66,7 +66,10 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -.01em; line-height: 1
 .device > img, .device > video { width: 100%; height: auto; }
 .phone { border-radius: clamp(26px, 4.4vw, 46px); padding: clamp(7px, 1.1vw, 12px); }
 .phone > img, .phone > video { border-radius: clamp(19px, 3.4vw, 36px); aspect-ratio: 1600 / 736; object-fit: cover; }
-.phone.tall > img { aspect-ratio: 736 / 1600; }
+.phone.tall > img, .phone.tall > video { aspect-ratio: 736 / 1600; }
+.videos figure.narrow .device { max-width: 300px; margin-inline: auto; }
+.videos figure.narrow figcaption { text-align: center; }
+.watchshot { display: block; max-width: 240px; width: 100%; height: auto; margin-inline: auto; border-radius: 34% / 28%; border: 1px solid #2a2f3d; box-shadow: 0 0 0 1px #000, 0 40px 90px rgba(0, 0, 0, .55); }
 .phone::before { content: ""; position: absolute; left: clamp(9px, 1.4vw, 16px); top: 50%; width: clamp(4px, .55vw, 6px); height: 14%; transform: translateY(-50%); border-radius: 99px; background: #000; opacity: .9; }
 .phone.tall::before { left: 50%; top: clamp(10px, 1.6vw, 18px); width: 28%; height: clamp(5px, .7vw, 8px); transform: translateX(-50%); }
 .pad { border-radius: clamp(22px, 3vw, 36px); padding: clamp(9px, 1.4vw, 16px); }
