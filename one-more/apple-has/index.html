@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=robots content='noindex,nofollow'><meta name=viewport content='width=device-width,initial-scale=1'><title>One More: Puzzle Rivals 1.4.1 — what Apple has</title><style>body{font:18px/1.5 -apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:18px;color:#111;background:#fafafa}h1{font-size:26px;margin:.2em 0}h2{font-size:21px;margin-top:1.6em;border-top:2px solid #ddd;padding-top:.7em}pre{white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;font:16px/1.45 ui-monospace,Menlo,monospace}.bad{background:#ffe9e9;border:2px solid #c22;border-radius:10px;padding:10px 14px}.ok{background:#e8f7ea;border:2px solid #2a8;border-radius:10px;padding:10px 14px}img{max-width:46%;border:1px solid #ccc;border-radius:10px;margin:4px}.fp{font:700 20px ui-monospace,Menlo,monospace}li{margin:.3em 0}small{color:#555}</style></head><body><h1>One More: Puzzle Rivals 1.4.1 (37)</h1><p><b>Pulled from Apple 12/21 9:05 AM CT.</b> This is Apple's copy, not our files.<br>Fingerprint: <span class=fp>abc702cdba1e442f</span></p><div class=ok><b>No problems found by the checks.</b> Read it anyway — a machine cannot judge a picture.</div><ul><li><b>State at Apple:</b> PREPARE_FOR_SUBMISSION</li><li><b>Build:</b> 37</li><li><b>Release:</b> MANUAL</li><li><b>App price:</b> 0.0</li></ul><h2>Review notes</h2><pre>One More: Puzzle Rivals is a free collection of sixteen short puzzle games, plus Party Mode with the One More Apple TV app (new in 1.4). No sign-in of ours; Game Center is optional.
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=robots content='noindex,nofollow'><meta name=viewport content='width=device-width,initial-scale=1'><title>One More: Puzzle Rivals 1.4.1 — what Apple has</title><style>body{font:18px/1.5 -apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:18px;color:#111;background:#fafafa}h1{font-size:26px;margin:.2em 0}h2{font-size:21px;margin-top:1.6em;border-top:2px solid #ddd;padding-top:.7em}pre{white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;font:16px/1.45 ui-monospace,Menlo,monospace}.bad{background:#ffe9e9;border:2px solid #c22;border-radius:10px;padding:10px 14px}.ok{background:#e8f7ea;border:2px solid #2a8;border-radius:10px;padding:10px 14px}img{max-width:46%;border:1px solid #ccc;border-radius:10px;margin:4px}.fp{font:700 20px ui-monospace,Menlo,monospace}li{margin:.3em 0}small{color:#555}</style></head><body><h1>One More: Puzzle Rivals 1.4.1 (37)</h1><p><b>Pulled from Apple 12/21 10:38 AM CT.</b> This is Apple's copy, not our files.<br>Fingerprint: <span class=fp>281fad2eac087c8d</span></p><div class=ok><b>No problems found by the checks.</b> Read it anyway — a machine cannot judge a picture.</div><ul><li><b>State at Apple:</b> PREPARE_FOR_SUBMISSION</li><li><b>Build:</b> 37</li><li><b>Release:</b> MANUAL</li><li><b>App price:</b> 0.0</li></ul><h2>Review notes</h2><pre>One More: Puzzle Rivals is a free collection of sixteen short puzzle games, plus Party Mode with the One More Apple TV app (new in 1.4). No sign-in of ours; Game Center is optional.
 
 - Every game, the daily challenge, achievements, ranks, unlocks and same-phone versus work without Game Center.
 - With Game Center signed in: leaderboards (Ranks tab → any board), achievements, and online versus (Versus tab → pick a game → Anyone / a friend / someone played before), which uses Game Center turn-based matches — each player plays one round on their own turn; a finished match offers Rematch.
@@ -173,14 +173,14 @@ Privacy
 Legal home
 Privacy policy
 One More: Puzzle Rivals — Privacy Policy
-Effective October 7, 2026; updated December 13, 2026 (Party Mode and the Apple TV app). Applies to the One More: Puzzle Rivals app for iPhone, iPad and Apple TV (shown on the device as &quot;One More&quot;, com.mytombrown.onemore ) by Tom Brown.
+Effective October 7, 2026; updated December 21, 2026 (the game in progress is now saved; rival records and what a versus match carries spelled out). Applies to the One More: Puzzle Rivals app for iPhone, iPad and Apple TV (shown on the device as &quot;One More&quot;, com.mytombrown.onemore ) by Tom Brown.
 The short version
 We run no servers and collect nothing. No accounts of ours, no ads, no tracking, no analytics.
 Your scores and progress are kept on your phone and in your own iCloud, so a new phone signed in to the same Apple Account picks them up.
 Rankings and versus run through Apple&#x27;s Game Center , only if you are signed in to it, under Apple&#x27;s privacy policy.
 Party Mode talks only between your own devices on the same Wi-Fi (the Apple TV and the phones in the room). Nothing from it reaches us.
 What the app stores, and where
-On the phone, in the app&#x27;s own settings storage (iOS UserDefaults ), and mirrored to your own iCloud key-value storage (Apple&#x27;s service, tied to your Apple Account). We cannot see either one.
+On the phone, in the app&#x27;s own settings storage (iOS UserDefaults ), and, except where a row says &quot;this phone only&quot;, mirrored to your own iCloud key-value storage (Apple&#x27;s service, tied to your Apple Account). We cannot see either one.
 What Why Where in the code
 Your best score in each game, lifetime points, rounds played
 Personal bests and the points total on the home screen
@@ -194,13 +194,19 @@ OneMore/Core/League.swift
 Achievements earned, versus wins and losses
 Your rank, achievements and earned unlocks
 OneMore/Core/Achievements.swift
+For each rival you have finished an online match with: their Game Center nickname and player ID, your wins, losses and ties against them, and when you last played
+Your record against each rival on the Versus tab
+OneMore/Core/RivalBook.swift
+The game you have in progress: the board, your moves and time, your Five Letters guesses, and for Crossword the theme you typed and its puzzle (this phone only)
+So your game comes back after the screen turns off or the app closes. It is erased when you finish or leave the game
+OneMore/Core/RoundSave.swift
 Your chosen tile colors, background, win effect and title (this phone only)
 To remember the Style tab
 OneMore/Kit/Style.swift
-None of this includes your name, email, contacts, location or anything typed except the guesses in Five Letters, which are not saved.
+None of this includes your own name, email, contacts or location. Five Letters guesses and a Crossword theme are saved only as part of the game you have in progress.
 Game Center (Apple)
 If you are signed in to Game Center, the app sends your scores to its leaderboards, reports achievements you earn, and runs online versus matches through Game Center turn-based matches.
-A versus match carries only what the game needs: the board seed, which game is played, and each player&#x27;s score.
+A versus match carries only what the game needs: the board seed, which game is played and its settings, and each player&#x27;s score. A Crossword match also carries the finished puzzle, including the theme you typed, so your rival solves the same one. A Tic-Tac-Toe match carries the moves.
 Friends list: if you tap Show my friends when picking a rival, iOS asks whether One More may see your Game Center friends. The list is shown on your phone so you can pick one; it is not saved or sent anywhere. Say no and everything else still works.
 Other players see your Game Center nickname and scores according to your Game Center settings. Apple runs Game Center under Apple&#x27;s Privacy Policy ; we do not receive your Apple Account details.
 Not signed in? Every game, the daily challenge, ranks, unlocks and same-phone versus still work. Only the world leaderboards and online versus need Game Center.
@@ -223,9 +229,4 @@ Stop iCloud sync: iOS Settings › your name › iCloud lets you turn off iCloud
 Forget everything on this phone: delete the app. The iCloud copy can be removed in iOS Settings › your name › iCloud › Manage Account Storage.
 Game Center data: manage or remove it in iOS Settings › Game Center, under Apple&#x27;s terms.
 Changes
-If a future version ever sends anything else off the device, or adds purchases, this policy will change first and the release notes will say so.
-Contact
-Tom Brown
-Support: appstoresupportwithasmile@icloud.com (the same address as the App Store support contact).
-© 2026 Thomas M Brown. One More: Puzzle Rivals.
-Legal home</pre><h2>Dead words checked</h2><p>None listed for this app.</p><p><small>Not on this page: the App Privacy label (Apple gives no way to read it) and the videos themselves.</small></p></body></html>
+If a </pre><h2>Dead words checked</h2><p>None listed for this app.</p><p><small>Not on this page: the App Privacy label (Apple gives no way to read it) and the videos themselves.</small></p></body></html>
