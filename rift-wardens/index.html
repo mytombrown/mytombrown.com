@@ -3,136 +3,287 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rift Wardens is a tower defense game for iPhone and iPad. Five rifts, eight towers, zombies, aliens, monsters, soldiers and giant bugs.">
-  <title>Rift Wardens | Tower defense</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <title>Rift Wardens — 3D tower defense for iPhone and iPad</title>
+  <meta name="description" content="Rift Wardens is 3D tower defense for iPhone and iPad. Four rifts, 80 levels, bugs, the undead, machines and plants. Rift One is free. No ads, no account.">
+  <link rel="canonical" href="https://mytombrown.com/rift-wardens/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="mytombrown.com">
+  <meta property="og:title" content="Rift Wardens">
+  <meta property="og:description" content="Four rifts are tearing open. Build towers, hold the valley, seal every one. 3D tower defense for iPhone and iPad.">
+  <meta property="og:url" content="https://mytombrown.com/rift-wardens/">
+  <meta property="og:image" content="https://mytombrown.com/rift-wardens/media/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b0616">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/rift-wardens-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rw.css?v=2">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Rift Wardens",
+    "operatingSystem": "iOS 18 or later, iPadOS 18 or later",
+    "applicationCategory": "GameApplication",
+    "genre": ["Tower defense", "Strategy"],
+    "gamePlatform": ["iPhone", "iPad"],
+    "playMode": "SinglePlayer",
+    "description": "3D tower defense for iPhone and iPad. Four rifts, 80 levels. Rift One is free.",
+    "url": "https://mytombrown.com/rift-wardens/",
+    "image": "https://mytombrown.com/rift-wardens/media/og.jpg",
+    "author": { "@type": "Person", "name": "Tom Brown", "url": "https://mytombrown.com/" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Is Rift Wardens free?", "acceptedAnswer": { "@type": "Answer", "text": "The app is free with no ads. Rift One is free, all 20 levels. In Classic, Dust Plains, Endless and the Daily Challenge are free. The other rifts are one-time purchases." } },
+      { "@type": "Question", "name": "Do I need the internet?", "acceptedAnswer": { "@type": "Answer", "text": "No. It plays offline. You need the internet to buy or restore a rift, and for the world leaderboard." } },
+      { "@type": "Question", "name": "What does it run on?", "acceptedAnswer": { "@type": "Answer", "text": "iPhone and iPad with iOS 18 or iPadOS 18 or later." } },
+      { "@type": "Question", "name": "What is Classic?", "acceptedAnswer": { "@type": "Answer", "text": "A second, top-down tower defense game inside the same app, with five rifts, 90 boards, Endless and a Daily Challenge." } }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <!-- NR-1598 (Tom 11/23, pick 8): built, NOT linked from the home page or nav until Tom says publish. -->
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="mytombrown.com home">
-      <img class="brand-icon" src="/assets/squishy-math-192.png" alt="" width="44" height="44">
-      <span>mytombrown.com</span>
-    </a>
-    <nav aria-label="Apps">
-      <a href="/">Home</a>
-      <a href="/squishy-math/">Squishy Math</a>
-      <a href="/squishy-words/">Squishy Words</a>
-      <a href="/team-assist/">Team Assist</a>
-      <a href="/srt-stream-tester/">SRT Stream Tester</a>
-      <a href="/family-meal-planner/">Family Meal Planner</a>
-      <a href="/satellite-surface-remote/">Surface Remote</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="./"><img src="../assets/rift-wardens-192.png" alt="" width="34" height="34">Rift Wardens</a>
+      <nav class="links" aria-label="Rift Wardens">
+        <a href="#rifts">Rifts</a>
+        <a href="#towers">Towers</a>
+        <a class="wide" href="#video">Video</a>
+        <a href="#classic">Classic</a>
+        <a href="#pricing">Pricing</a>
+        <a href="https://help.mytombrown.com/riftwardens/">Help</a>
+      </nav>
+      <span class="get soon">Coming soon</span>
+    </div>
   </header>
 
   <main>
-    <section class="hero with-icon">
-      <img class="hero-icon" src="/assets/rift-wardens-192.png" alt="" width="120" height="120">
-      <div>
-        <p class="eyebrow">Tower defense · iPhone and iPad</p>
-        <h1>Rift Wardens</h1>
-        <p class="lede">Five rifts are tearing open. Zombies, aliens, monsters, soldiers and giant bugs are coming through. Build towers, hold the line, seal every rift.</p>
-        <div class="actions">
-          <span class="status">Coming soon to the App Store</span>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <img class="logo" src="media/logo.png" alt="Rift Wardens" width="920" height="470">
+          <h1>Four rifts are tearing open. Hold the valley.</h1>
+          <p class="lede">3D tower defense for iPhone and iPad. Put your towers on the high ground, wall off the valleys, and stop what comes through.</p>
+          <div class="cta">
+            <span class="soonline">Coming soon to the App Store</span>
+            <a class="ghost" href="#video">Watch it play</a>
+          </div>
+          <ul class="facts">
+            <li>Rift One free</li>
+            <li>No ads</li>
+            <li>No account</li>
+            <li>Plays offline</li>
+          </ul>
+        </div>
+        <div class="stage">
+          <div class="glow"></div>
+          <div class="device phone tall">
+            <video src="media/hero.mp4" poster="media/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Rift Wardens on an iPhone: a fight in each of the four rifts"></video>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="block" id="video">
-      <p class="eyebrow">Watch</p>
-      <h2>Thirty seconds of a rift.</h2>
-      <video src="/assets/rift-wardens/preview.mp4" poster="/assets/rift-wardens/01.jpg" controls playsinline muted loop preload="none" style="max-width:100%;border-radius:18px"></video>
-    </section>
-
-    <section class="block" id="how-to-play">
-      <p class="eyebrow">How to play</p>
-      <h2>Build, start, survive.</h2>
-      <ol class="steps">
-        <li><strong>Pick a rift, then a board.</strong> Dust Plains board 1 teaches the game.</li>
-        <li><strong>Tap a square</strong> next to the path and pick a tower.</li>
-        <li><strong>Tap START.</strong> Enemies walk the path to your base.</li>
-        <li><strong>Between waves</strong> you get up to 2 minutes to build. The score clock stops. Tap SKIP to go now.</li>
-        <li><strong>Tap a tower</strong> to upgrade it. Three paths each.</li>
-        <li><strong>Earn XP</strong> every wave. Spend it on new towers and higher tower levels.</li>
-      </ol>
-    </section>
-
-    <section class="block">
-      <p class="eyebrow">The rifts</p>
-      <h2>Five worlds, five wardens.</h2>
-      <ul class="big-list">
-        <li><strong>Dust Plains:</strong> aliens. Warden Kade Marrow. 10 boards.</li>
-        <li><strong>Grave Rift:</strong> zombies. Warden Ash Holloway. 20 boards. New tower: Flame Tower.</li>
-        <li><strong>Fang Rift:</strong> monsters. Warden Bryn Thorne. 20 boards. New tower: Frost Cannon.</li>
-        <li><strong>Iron Rift:</strong> soldiers. Warden Rook Danner. 20 boards. New tower: Railgun.</li>
-        <li><strong>Hive Rift:</strong> giant bugs. Warden Tamsin Reed. 20 boards. New tower: Flak Tower.</li>
-        <li><strong>Endless</strong> mixes every rift you've opened. <strong>Daily Challenge:</strong> one board a day, the same for everyone.</li>
-      </ul>
-    </section>
-
-    <section class="block" id="how-to-beat">
-      <p class="eyebrow">How to beat them</p>
-      <h2>Commander Vale's field reports.</h2>
-      <ul class="big-list">
-        <li><strong>Skitters:</strong> small and fast. Machine Gun.</li>
-        <li><strong>Shellbacks:</strong> bullets bounce off. Arc Coil cuts through armor.</li>
-        <li><strong>Brutes:</strong> huge and slow. Rocket Launcher.</li>
-        <li><strong>The Overlord:</strong> put Mortars on a bend so it walks through every blast.</li>
-        <li><strong>Bloaters:</strong> burst into 4 Crawlers. Kill them early, far from your base.</li>
-        <li><strong>Grave Lord:</strong> raises the fallen. Flame Tower: what burns stays down.</li>
-        <li><strong>Hidebacks:</strong> heal. Freeze them with Frost Cannon. Frozen hides don't heal.</li>
-        <li><strong>Leapers:</strong> jump ahead. Cover the far end of the path too.</li>
-        <li><strong>Fang King:</strong> its roar speeds up the pack. Freeze it, then focus fire.</li>
-        <li><strong>Shield Troopers:</strong> Mortar drops over the shield. Railgun goes through it.</li>
-        <li><strong>Medics:</strong> heal soldiers near them. Take the Medic out first.</li>
-        <li><strong>Iron Walker:</strong> Railguns lined up on a long straight.</li>
-        <li><strong>Hornets:</strong> they fly. Mortars can't reach them. Flak Tower.</li>
-        <li><strong>Burrowers:</strong> dig under the path. Build where they come back up.</li>
-        <li><strong>Hive Queen:</strong> flies and calls Hornets. Flak first, then everything.</li>
-      </ul>
-    </section>
-
-    <section class="block">
-      <p class="eyebrow">Screenshots</p>
-      <h2>What it looks like.</h2>
-      <div class="shots">
-        <figure><img src="/assets/rift-wardens/01.jpg" alt="A Grave Rift board mid-fight" loading="lazy"><figcaption>Hold the rift</figcaption></figure>
-        <figure><img src="/assets/rift-wardens/02.jpg" alt="A tower's three upgrade paths" loading="lazy"><figcaption>8 towers, 3 paths each</figcaption></figure>
-        <figure><img src="/assets/rift-wardens/03.jpg" alt="The rift list" loading="lazy"><figcaption>5 rifts, 90 boards</figcaption></figure>
-        <figure><img src="/assets/rift-wardens/04.jpg" alt="The Daily Challenge in play" loading="lazy"><figcaption>Daily Challenge</figcaption></figure>
-        <figure><img src="/assets/rift-wardens/05.jpg" alt="An Endless run" loading="lazy"><figcaption>Endless</figcaption></figure>
-        <figure><img src="/assets/rift-wardens/06.jpg" alt="The same board in four looks" loading="lazy"><figcaption>Four looks</figcaption></figure>
+    <section class="band" id="rifts">
+      <div class="wrap">
+        <div class="head">
+          <h2>Four rifts. Four kinds of trouble.</h2>
+          <p>20 levels in each, with a giant boss at the end. Play them in any order.</p>
+        </div>
+        <div class="rifts">
+          <figure class="rift" style="--c:var(--r1)">
+            <div class="device phone tall"><video src="media/rift-1.mp4" poster="media/rift-1-poster.jpg" muted loop playsinline preload="none" data-play aria-label="A fight in Rift One, The Swarm"></video></div>
+            <h3>The Swarm <span class="tag">Free</span></h3>
+            <p>Bugs in numbers, with acid. The Brood Queen hatches more as she walks.</p>
+          </figure>
+          <figure class="rift" style="--c:var(--r2)">
+            <div class="device phone tall"><video src="media/rift-2.mp4" poster="media/rift-2-poster.jpg" muted loop playsinline preload="none" data-play aria-label="A fight in Rift Two, The Undead"></video></div>
+            <h3>The Undead <span class="tag">$4.99</span></h3>
+            <p>Slow, endless, and some in thick iron. New tower: Flame.</p>
+          </figure>
+          <figure class="rift" style="--c:var(--r3)">
+            <div class="device phone tall"><video src="media/rift-3.mp4" poster="media/rift-3-poster.jpg" muted loop playsinline preload="none" data-play aria-label="A fight in Rift Three, The Machines"></video></div>
+            <h3>The Machines <span class="tag">$4.99</span></h3>
+            <p>Shields, saws and bombers. New tower: Rocket Launcher.</p>
+          </figure>
+          <figure class="rift" style="--c:var(--r4)">
+            <div class="device phone tall"><video src="media/rift-4.mp4" poster="media/rift-4-poster.jpg" muted loop playsinline preload="none" data-play aria-label="A fight in Rift Four, The Plants, with the Freeze Cannon"></video></div>
+            <h3>The Plants <span class="tag">$4.99</span></h3>
+            <p>They heal when you look away. New tower: Freeze Cannon.</p>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <section class="block" id="press">
-      <p class="eyebrow">Press kit</p>
-      <h2>For writers and video makers.</h2>
-      <ul class="big-list">
-        <li><strong>Name:</strong> Rift Wardens: Tower Defense.</li>
-        <li><strong>Platforms:</strong> iPhone and iPad.</li>
-        <li><strong>Genre:</strong> tower defense, Games › Strategy.</li>
-        <li><strong>Made by:</strong> Thomas M Brown.</li>
-        <li><strong>In one line:</strong> five rifts, five wardens, eight towers, and zombies, aliens, monsters, soldiers and giant bugs coming through.</li>
-        <li><strong>Download:</strong> <a href="/assets/rift-wardens/header.jpg">header art</a> · <a href="/assets/rift-wardens-1024.png">icon</a> · screenshots above (tap to open full size).</li>
-      </ul>
+    <section class="band alt" id="towers">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <h2>Every hill counts.</h2>
+            <ul class="points">
+              <li><strong>High ground reaches farther.</strong> A hill can also block a straight shot.</li>
+              <li><strong>Wall off a valley.</strong> Monsters go around a blocker, or stop and chew through it.</li>
+              <li><strong>Build on top.</strong> A tower fits on a blocker. If the wall falls, so does the tower.</li>
+              <li><strong>They hit back.</strong> Acid wears towers down. Keep a Repair close.</li>
+              <li><strong>Start early.</strong> Every second you do not wait adds to your score.</li>
+            </ul>
+          </div>
+          <div class="tablewrap">
+            <table>
+              <thead><tr><th>Tower</th><th>Good at</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Pulse</th><td>Flyers and fast monsters</td></tr>
+                <tr><th scope="row">Mortar</th><td>Crowds and armor, over hills</td></tr>
+                <tr><th scope="row">Arc</th><td>Slowing them to half speed</td></tr>
+                <tr><th scope="row">Repair</th><td>Healing every tower in its ring</td></tr>
+                <tr><th scope="row">Flame</th><td>Burning a whole crowd</td></tr>
+                <tr><th scope="row">Rocket Launcher</th><td>Hunting air and ground</td></tr>
+                <tr><th scope="row">Freeze Cannon</th><td>A ring of cold that stops attacks</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="contact-band">
-      <div>
-        <p class="eyebrow">Questions or press?</p>
-        <h2>Email us</h2>
+    <section class="band" id="video">
+      <div class="wrap">
+        <div class="head">
+          <h2>Watch it play.</h2>
+          <p>Filmed in the real app.</p>
+        </div>
+        <div class="videos tall">
+          <figure>
+            <div class="device phone tall"><video src="media/first-tower.mp4" poster="media/first-tower-poster.jpg" controls muted playsinline preload="none" aria-label="Placing the first tower on level one"></video></div>
+            <figcaption>Your first tower. The first level teaches you.</figcaption>
+          </figure>
+          <figure>
+            <div class="device phone tall"><video src="media/rifts.mp4" poster="media/rifts-poster.jpg" controls muted playsinline preload="none" aria-label="Choosing a rift and a level"></video></div>
+            <figcaption>Pick a rift, pick a level.</figcaption>
+          </figure>
+          <figure>
+            <div class="device phone tall"><video src="media/classic.mp4" poster="media/classic-poster.jpg" controls muted playsinline preload="none" aria-label="A wave in Classic"></video></div>
+            <figcaption>Classic: the top-down game inside.</figcaption>
+          </figure>
+          <figure>
+            <div class="device phone tall"><video src="media/looks.mp4" poster="media/looks-poster.jpg" controls muted playsinline preload="none" aria-label="Switching looks in Classic"></video></div>
+            <figcaption>Switch the look of Classic.</figcaption>
+          </figure>
+        </div>
       </div>
-      <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+    </section>
+
+    <section class="band alt" id="classic">
+      <div class="wrap">
+        <div class="split flip">
+          <div>
+            <h2>A second game inside.</h2>
+            <ul class="points">
+              <li><strong>Classic is top-down.</strong> Five rifts, 90 boards, eight towers with three upgrade paths each.</li>
+              <li><strong>Daily Challenge.</strong> One board a day, the same for everyone. Free.</li>
+              <li><strong>World leaderboard.</strong> Through Apple's Game Center, if you want it.</li>
+              <li><strong>Endless.</strong> No last wave. How far can you get? Free.</li>
+              <li><strong>Look Pack 1.</strong> Play it in 16-bit pixels, flat blocks or neon lines.</li>
+            </ul>
+          </div>
+          <div class="stage">
+            <div class="glow"></div>
+            <div class="device phone tall" style="max-width:320px;margin-inline:auto"><video src="media/four-looks.mp4" poster="media/four-looks-poster.jpg" muted loop playsinline preload="none" data-play aria-label="Classic in its four looks"></video></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="pricing">
+      <div class="wrap">
+        <div class="head">
+          <h2>Start free. Buy only what you want.</h2>
+          <p>Every purchase is one time. No ads, no subscription.</p>
+        </div>
+        <div class="price">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="amt">$0</p>
+            <p class="muted">Keep it as long as you like.</p>
+            <ul>
+              <li>Rift One: The Swarm, all 20 levels</li>
+              <li>Classic: Dust Plains, 10 boards</li>
+              <li>Endless and the Daily Challenge</li>
+            </ul>
+          </div>
+          <div class="plan pro">
+            <h3>3D rifts</h3>
+            <p class="amt">$4.99 <small>each</small></p>
+            <p class="muted">20 levels, new monsters and a new tower.</p>
+            <ul>
+              <li>The Undead</li>
+              <li>The Machines</li>
+              <li>The Plants</li>
+            </ul>
+          </div>
+          <div class="plan">
+            <h3>Classic extras</h3>
+            <p class="amt">$0.99 <small>a rift</small></p>
+            <p class="muted">Grave, Fang, Iron or Hive. 20 boards each.</p>
+            <ul>
+              <li>All 4 Classic Rifts: $2.99</li>
+              <li>Look Pack 1, three looks: $1.99</li>
+            </ul>
+          </div>
+        </div>
+        <p class="muted" style="margin-top:18px">US prices. Your App Store shows your own.</p>
+      </div>
+    </section>
+
+    <section class="band alt" id="faq">
+      <div class="wrap">
+        <div class="head"><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>When can I get it?</summary><p>Soon. It is being tested now.</p></details>
+          <details><summary>Is it really free?</summary><p>The app is, with no ads. Rift One is all yours: 20 levels. So are Dust Plains, Endless and the Daily Challenge in Classic. The other rifts are one-time purchases.</p></details>
+          <details><summary>What does it run on?</summary><p>iPhone and iPad with iOS 18 or iPadOS 18 or later. On an older device, turn on Softer picture in the game menu.</p></details>
+          <details><summary>Do I need the internet?</summary><p>No. It plays offline. You need the internet to buy or restore, and for the world leaderboard.</p></details>
+          <details><summary>I have a new phone. Do I pay again?</summary><p>No. Tap Restore purchases on any buy screen, with the same Apple Account.</p></details>
+          <details><summary>What do you collect?</summary><p>Nothing. If you sign in to Game Center, your Daily Challenge score goes to Apple's leaderboard. <a href="https://legal.mytombrown.com/rift-wardens/privacy/">Privacy policy</a>.</p></details>
+        </div>
+        <p style="margin-top:28px"><a class="btn light" href="https://help.mytombrown.com/riftwardens/">Read the full help</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Thomas M Brown.</p>
-    <p><a href="https://legal.mytombrown.com/rift-wardens/privacy/">Privacy</a> · <a href="https://legal.mytombrown.com/rift-wardens/support/">Support</a> · <a href="https://legal.mytombrown.com/terms/">Terms</a> · <a href="https://help.mytombrown.com/riftwardens/">Rift Wardens help</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://help.mytombrown.com/riftwardens/">Help</a>
+        <a href="https://legal.mytombrown.com/rift-wardens/privacy/">Privacy</a>
+        <a href="https://legal.mytombrown.com/rift-wardens/support/">Support</a>
+        <a href="mailto:appstoresupportwithasmile@icloud.com">Email us</a>
+        <a href="../">All apps</a>
+      </nav>
+      <p>© 2026 Thomas M Brown. Questions or press: appstoresupportwithasmile@icloud.com.</p>
+    </div>
   </footer>
+  <script>
+  {
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still) {
+      document.querySelectorAll('video[autoplay], video[data-play]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    } else {
+      // the rift clips play only while they are on screen
+      const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .35 });
+      document.querySelectorAll('video[data-play]').forEach(v => seen.observe(v));
+    }
+  }
+  </script>
 </body>
 </html>
