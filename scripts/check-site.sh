@@ -20,12 +20,14 @@ if [[ "${1:-}" == "--local" ]]; then
 else
   code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://mytombrown.com/)
   [[ "$code" == "200" ]] || red "https://mytombrown.com/ answered $code (DNS or Pages not live yet)"
-  if curl -s --max-time 20 https://mytombrown.com/squishy-math/ | grep -q 'How to play'; then
+  # Read the page once: piping curl into grep -q fails under pipefail when grep stops early.
+  page=$(curl -s --max-time 20 https://mytombrown.com/squishy-math/)
+  if grep -q 'How to play' <<<"$page"; then
     echo "ok: /squishy-math/ carries 'How to play'"
   else
     red "https://mytombrown.com/squishy-math/ has no 'How to play'"
   fi
-  if curl -s --max-time 20 https://mytombrown.com/squishy-math/ | grep -q 'The Learning Center'; then
+  if grep -q 'The Learning Center' <<<"$page"; then
     echo "ok: /squishy-math/ carries 'The Learning Center' (2.0)"
   else
     red "https://mytombrown.com/squishy-math/ has no 'The Learning Center' (2.0)"
