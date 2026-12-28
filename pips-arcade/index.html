@@ -3,125 +3,201 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pip's Arcade: Welcome to DotVille. Sky Patrol, Splat Defense and the Claw Machine in one paper town. Earn tickets, shop the Prize Counter, make your room. How to play.">
-  <title>Pip's Arcade | How to play</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="canonical" href="https://mytombrown.com/pips-arcade/">
+  <title>Pip's Arcade — claw machine and plane games for kids on iPhone</title>
+  <meta name="description" content="Pip's Arcade: Welcome to DotVille. Sky Patrol, Splat Defense and the Claw Machine in one paper town. Earn tickets, shop the Prize Counter and make your own room. No ads.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mytombrown.com/pips-arcade/">
+  <meta property="og:site_name" content="mytombrown.com">
+  <meta property="og:title" content="Pip's Arcade">
+  <meta property="og:description" content="Welcome to DotVille. Two games, a Claw Machine, a Prize Counter and a room of your own.">
+  <meta property="og:image" content="https://mytombrown.com/pips-arcade/media/share.jpg">
+  <meta name="theme-color" content="#fffaf0">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" href="../assets/pips-arcade-192.png">
+  <link rel="stylesheet" href="pa.css?v=1">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="/" aria-label="mytombrown.com home">
-      <img class="brand-icon" src="/assets/pips-arcade-192.png" alt="" width="44" height="44">
-      <span>mytombrown.com</span>
-    </a>
-    <nav aria-label="Apps">
-      <a href="/">Home</a>
-      <a href="/squishy-math/">Squishy Math</a>
-      <a href="/pips-arcade/" aria-current="page">Pip's Arcade</a>
-      <a href="/squishy-words/">Squishy Words</a>
-      <a href="/one-more/">One More</a>
-      <a href="/team-assist/">Team Assist</a>
-      <a href="/srt-stream-tester/">SRT Stream Tester</a>
-      <a href="/family-dinner-plans/">Family Dinner Plans</a>
-      <a href="/satellite-surface-remote/">Surface Remote</a>
-    </nav>
+  <header class="bar">
+    <div class="wrap">
+      <a class="mark" href="./"><img src="../assets/pips-arcade-192.png" alt="" width="38" height="38">Pip's Arcade</a>
+      <nav class="links" aria-label="Pip's Arcade">
+        <a href="#town">Town</a>
+        <a href="#how-to-play">How to play</a>
+        <a href="#video">Video</a>
+        <a href="#grown-ups">Grown-ups</a>
+        <a href="https://help.mytombrown.com/squishyskypatrol/">Help</a>
+      </nav>
+      <span class="soon">Coming soon</span>
+    </div>
   </header>
 
   <main>
-    <section class="hero with-icon">
-      <img class="hero-icon" src="/assets/pips-arcade-192.png" alt="" width="120" height="120">
-      <div>
-        <p class="eyebrow">Kids games · iPhone</p>
-        <h1>Pip's Arcade</h1>
-        <p class="lede">Welcome to DotVille, Pip's little paper town. Every building is something to do. Two games, a Claw Machine, a Prize Counter and a room of your own. No ads.</p>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Welcome to DotVille.</h1>
+          <p class="lede">Pip's little paper town, where every house is something to do. Fly a paper plane. Splat some paint. Grab a Dot at the Claw Machine and take it home to your room.</p>
+          <div class="cta">
+            <span class="soon">Coming soon to iPhone</span>
+            <a class="btn" href="#town">Look around the town</a>
+          </div>
+          <p class="facts">For ages 9 to 11. No ads. No accounts.</p>
+        </div>
+        <div>
+          <div class="phone"><video src="media/hero.mp4" poster="media/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DotVille, Sky Patrol, Splat Defense and the Claw Machine played on an iPhone"></video></div>
+        </div>
+      </div>
+      <svg class="hills" viewBox="0 0 1440 360" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 150C230 60 480 70 760 130S1240 150 1440 80V360H0Z" fill="#a5d584"/>
+        <path d="M0 164C230 74 480 84 760 144S1240 164 1440 94" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="9 7" vector-effect="non-scaling-stroke"/>
+        <path d="M0 250C260 190 560 200 820 240S1260 260 1440 210V360H0Z" fill="#6fb95a"/>
+      </svg>
+    </section>
+
+    <section class="band" id="town">
+      <div class="wrap">
+        <div class="head">
+          <h2>Five houses. Tap one and go in.</h2>
+          <p>Playing earns stars and tickets. Spend the tickets at the Prize Counter.</p>
+        </div>
+        <ul class="town">
+          <li><a class="paper" href="#sky-patrol"><img src="media/h-sky.jpg" alt="" width="360" height="360"><b>Sky Patrol</b><span>Pop grumpy clouds until they cheer up.</span></a></li>
+          <li><a class="paper" href="#splat-defense"><img src="media/h-splat.jpg" alt="" width="360" height="360"><b>Splat Defense</b><span>Build paint towers and color it back in.</span></a></li>
+          <li><a class="paper" href="#how-to-play"><img src="media/h-claw.jpg" alt="" width="360" height="360"><b>Claw Machine</b><span>Line it up and grab a Dot.</span></a></li>
+          <li><a class="paper" href="#prizes"><img src="media/h-prizes.jpg" alt="" width="360" height="360"><b>Prize Counter</b><span>Trade tickets for prizes.</span></a></li>
+          <li><a class="paper" href="#prizes"><img src="media/h-room.jpg" alt="" width="360" height="360"><b>My Room</b><span>Where everything you win lives.</span></a></li>
+        </ul>
       </div>
     </section>
 
-    <section class="block">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">Sky Patrol</p>
-          <h2>Fly. Pop. Cheer them up.</h2>
-          <ul class="big-list">
-            <li><strong>Fly a paper plane</strong> and pop grumpy clouds until they cheer up.</li>
-            <li><strong>400 levels</strong> across Rainbow Skies, Cosmic Coast, Thunder Tops and Frosty Flight.</li>
-            <li><strong>A boss</strong> at the end of every world.</li>
-          </ul>
+    <section class="band sky" id="sky-patrol">
+      <div class="wrap">
+        <div class="head">
+          <h2>Sky Patrol: fly, pop, cheer them up.</h2>
+          <p>Drag with one thumb and the plane pops clouds by itself. 400 levels in four lands, with a boss at the end of every world.</p>
         </div>
-        <div>
-          <p class="eyebrow">Splat Defense</p>
-          <h2>Paint the town back.</h2>
-          <ul class="big-list">
-            <li><strong>Baron Bleach and Count Socksworth</strong> want the town colorless.</li>
-            <li><strong>Build paint towers</strong> along the path and splat the Blanks back into color.</li>
-            <li><strong>200 levels</strong> in Paint Park and Spin Cycle.</li>
+        <ul class="lands">
+          <li class="paper"><img src="media/l-rainbow.jpg" alt="A paper plane popping grey clouds in a blue sky" width="600" height="600" loading="lazy"><b>Rainbow Skies</b><span>A paper plane and a missing kite.</span></li>
+          <li class="paper"><img src="media/l-cosmic.jpg" alt="A rocket flying among purple space clouds" width="600" height="600" loading="lazy"><b>Cosmic Coast</b><span>A rocket jet in starry space.</span></li>
+          <li class="paper"><img src="media/l-thunder.jpg" alt="A biplane under storm clouds above rooftops" width="600" height="600" loading="lazy"><b>Thunder Tops</b><span>A Storm Glider over the rooftops.</span></li>
+          <li class="paper"><img src="media/l-frosty.jpg" alt="A mug-shaped rocket flying past an ice palace" width="600" height="600" loading="lazy"><b>Frosty Flight</b><span>A Cocoa Rocket that shoots marshmallows.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band grass" id="splat-defense">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <h2>Splat Defense: paint the town back.</h2>
+            <ul class="points">
+              <li><strong>Baron Bleach and Count Socksworth</strong> want the town colorless.</li>
+              <li><strong>Build paint towers</strong> along the path and splat the Blanks back into color.</li>
+              <li><strong>Fold a paper bridge</strong> to send them the long way round.</li>
+              <li><strong>200 levels</strong> in two lands.</li>
+            </ul>
+          </div>
+          <ul class="lands two">
+            <li class="paper"><img src="media/l-paint.jpg" alt="Paint towers beside a path in a green park" width="600" height="600" loading="lazy"><b>Paint Park</b><span>Where Baron Bleach begins.</span></li>
+            <li class="paper"><img src="media/l-spin.jpg" alt="Paint towers beside a path in a laundry room" width="600" height="600" loading="lazy"><b>Spin Cycle</b><span>A whole land of laundry.</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="block" id="how-to-play">
-      <p class="eyebrow">The Claw Machine</p>
-      <h2>Line it up. Grab a Dot.</h2>
-      <ol class="steps">
-        <li><strong>Pip shows you how,</strong> then it's your turn.</li>
-        <li><strong>Line up the claw</strong> and grab.</li>
-        <li><strong>The first Dot you win each day</strong> goes to your room.</li>
-        <li><strong>Win the same Dot again</strong> and it grows: small, medium, large.</li>
-        <li><strong>More wins that day</strong> pay tickets.</li>
-      </ol>
+    <section class="band violet" id="how-to-play">
+      <div class="wrap">
+        <div class="split flip">
+          <div>
+            <h2>The Claw Machine: line it up, grab a Dot.</h2>
+            <ol class="steps">
+              <li><strong>Pip shows you how,</strong> then it's your turn.</li>
+              <li><strong>Hold an arrow</strong> to slide the claw. Tap GRAB.</li>
+              <li><strong>Hope it holds.</strong> Dots are slippery, so try again as often as you like.</li>
+              <li><strong>The first Dot you win each day</strong> goes to your room.</li>
+              <li><strong>Win the same Dot again</strong> and it grows: small, medium, large.</li>
+            </ol>
+          </div>
+          <div><div class="phone"><img src="media/claw.jpg" alt="The Claw Machine with a pile of Dots and a big GRAB button" width="736" height="1600" loading="lazy"></div></div>
+        </div>
+      </div>
     </section>
 
-    <section class="block">
-      <div class="two-col">
-        <div>
-          <p class="eyebrow">Tickets and prizes</p>
+    <section class="band" id="prizes">
+      <div class="wrap">
+        <div class="head">
           <h2>Play to earn. Never to buy.</h2>
-          <ul class="big-list">
-            <li><strong>Every mission pays tickets.</strong> More stars, more tickets. Beat your best and you get the difference.</li>
-            <li><strong>Pip's Prize Counter</strong> trades tickets for Dots, hats for Pip, room decor and friends from DotVille Quest.</li>
-            <li><strong>Tickets come from playing.</strong> They can never be bought.</li>
-          </ul>
+          <p>Every level pays tickets, and more stars pay more. Tickets come from playing. They can never be bought.</p>
         </div>
-        <div>
-          <p class="eyebrow">My Room and Pip</p>
-          <h2>Make it yours.</h2>
-          <ul class="big-list">
-            <li><strong>Everything you win</strong> shows up in My Room.</li>
-            <li><strong>Drag anything</strong> where you like and it stays there.</li>
-            <li><strong>Tap a Dot or a friend</strong> to read who they are.</li>
-            <li><strong>Stars from every game</strong> open hats for Pip. A daily challenge adds bonus stars.</li>
-          </ul>
+        <div class="trio">
+          <figure><div class="phone"><img src="media/prizes.jpg" alt="Pip behind the Prize Counter with ten Dots to choose from" width="736" height="1600" loading="lazy"></div><figcaption><b>Shop the Prize Counter</b>Dots, hats for Pip, room decor and friends from DotVille Quest.</figcaption></figure>
+          <figure><div class="phone"><img src="media/room.jpg" alt="My Room with Dots on the bed, the shelves and the dresser" width="736" height="1600" loading="lazy"></div><figcaption><b>Make your room</b>Drag anything where you like. Tap a Dot to read who it is.</figcaption></figure>
+          <figure><div class="phone"><img src="media/closet.jpg" alt="Pip's Closet with Pip wearing a gold crown" width="736" height="1600" loading="lazy"></div><figcaption><b>Dress up Pip</b>Stars from every game open hats. A new daily challenge adds bonus stars.</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <section class="block">
-      <p class="eyebrow">Made for kids</p>
-      <h2>Safe by design.</h2>
-      <ul class="big-list">
-        <li><strong>No ads.</strong> No accounts. No data collected.</li>
-        <li><strong>The first 10 levels of every land are free.</strong> More levels are one purchase per land, behind a grown-up check. Restore Purchases is on the Pick a Land screen.</li>
-        <li><strong>Progress is saved</strong> on the device and in your own iCloud.</li>
-        <li><strong>Game Center is optional.</strong> Only the best score goes to the leaderboard.</li>
-      </ul>
-      <div class="note"><p>Privacy policy: <a href="https://legal.mytombrown.com/sky-patrol/privacy/">legal.mytombrown.com/sky-patrol/privacy</a> · Support: <a href="https://legal.mytombrown.com/sky-patrol/support/">legal.mytombrown.com/sky-patrol/support</a></p></div>
+    <section class="band sky" id="duo">
+      <div class="wrap">
+        <div class="split">
+          <div class="duo"><img src="media/duo-town.jpg" alt="DotVille filling the open screen of an iPhone Duo" width="1400" height="985" loading="lazy"></div>
+          <div>
+            <h2>Open an iPhone Duo and the town opens up too.</h2>
+            <p class="lede">DotVille fills the big screen, and the small one when it is closed.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="contact-band">
-      <div>
-        <p class="eyebrow">Questions?</p>
-        <h2>Email support</h2>
+    <section class="band" id="video">
+      <div class="wrap">
+        <div class="split flip">
+          <div>
+            <h2>Take the 26-second tour.</h2>
+            <p class="lede">The whole town, recorded in the app. No sound.</p>
+          </div>
+          <div><div class="phone"><video src="media/tour.mp4" poster="media/tour-poster.jpg" controls muted playsinline preload="none" aria-label="A tour of DotVille: every game, the Prize Counter, My Room and Pip's Closet"></video></div></div>
+        </div>
       </div>
-      <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+    </section>
+
+    <section class="band grass" id="grown-ups">
+      <div class="wrap">
+        <div class="head"><h2>For grown-ups</h2></div>
+        <div class="adults paper">
+          <div><h3>No ads, no accounts, no data collected</h3><p>There are no links out of the app and nothing is sent to us.</p></div>
+          <div><h3>Free to start</h3><p>The first 10 levels of every land are free. The rest of a land is one $0.99 purchase, once, behind a grown-up check. The town, Claw Machine, Prize Counter and My Room are free.</p></div>
+          <div><h3>Claw tries are never sold</h3><p>The Claw Machine is free to play, and tickets have no money value.</p></div>
+          <div><h3>Game Center is optional</h3><p>If your child is signed in, only the best scores go to Apple's leaderboards. Say no and every game plays the same.</p></div>
+        </div>
+        <div class="faq" style="margin-top:28px">
+          <details class="paper"><summary>What do I need?</summary><p>An iPhone on iOS 17 or later.</p></details>
+          <details class="paper"><summary>Does progress move to a new iPhone?</summary><p>Levels, stars and scores are saved in your own iCloud. Tickets, prizes and My Room stay on the iPhone they were won on.</p></details>
+          <details class="paper"><summary>How do I get a purchase back?</summary><p>Tap Restore Purchases on the Pick a Land screen of either game.</p></details>
+        </div>
+        <p style="margin:28px 0 0"><a class="btn" href="https://help.mytombrown.com/squishyskypatrol/">Read the full help</a></p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Thomas M Brown.</p>
-    <p><a href="https://legal.mytombrown.com/sky-patrol/privacy/">Privacy</a> · <a href="https://legal.mytombrown.com/terms/">Terms</a> · <a href="https://help.mytombrown.com/squishyskypatrol/">Pip's Arcade help</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <nav aria-label="More">
+        <a href="https://help.mytombrown.com/squishyskypatrol/">Help</a>
+        <a href="https://legal.mytombrown.com/sky-patrol/support/">Support</a>
+        <a href="https://legal.mytombrown.com/sky-patrol/privacy/">Privacy</a>
+        <a href="https://legal.mytombrown.com/terms/">Terms</a>
+        <a href="mailto:appstoresupportwithasmile@icloud.com">appstoresupportwithasmile@icloud.com</a>
+        <a href="../">All apps</a>
+      </nav>
+      <p>© 2026 Thomas M Brown</p>
+    </div>
   </footer>
+  <script>
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    }
+  </script>
 </body>
 </html>
