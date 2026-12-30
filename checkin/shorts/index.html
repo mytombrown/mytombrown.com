@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Shorts</title>
+  <style>
+    body { margin:0 auto; max-width:460px; padding:16px; background:#15112a; color:#f4efe6; font:18px/1.45 -apple-system, system-ui, sans-serif; }
+    h1 { font-size:1.4rem; margin:4px 0 12px; } h2 { font-size:1.25rem; margin:36px 0 10px; }
+    .box { background:#241d40; border-radius:14px; padding:12px 14px; margin:10px 0; }
+    .box b { color:#ffcc40; }
+    video { width:100%; aspect-ratio:9/16; border-radius:14px; background:#000; display:block; }
+    button { border:0; border-radius:12px; padding:13px 16px; font:700 1rem -apple-system, system-ui, sans-serif; background:#ffcc40; color:#15112a; }
+    button.wide { width:100%; margin:10px 0 0; font-size:1.1rem; } button.small { background:#3a3160; color:#f4efe6; padding:9px 14px; margin-top:8px; }
+    button:disabled { opacity:.5; } .label { color:#a79fc6; font-size:.85rem; }
+    form { display:none; gap:8px; } input { flex:1; min-width:0; font-size:1.05rem; padding:12px; border-radius:10px; border:0; }
+    a { color:#ffcc40; }
+  </style>
+</head>
+<body>
+  <h1>One More: 16 Shorts</h1>
+  <form id="unlock"><input id="pass" type="password" placeholder="Check-in passphrase" autocapitalize="none" autocorrect="off"><button>Unlock</button></form>
+  <div id="out">Loading…</div>
+<script>
+// Published by appops docs/drafts/shorts/onemore-16/publish.py. Everything here is AES-256-GCM under the check-in
+// passphrase, which this phone already keeps (localStorage 'checkin-pass'), so the public site holds only ciphertext.
+(async function () {
+  const out = document.getElementById('out'), form = document.getElementById('unlock'), pass = document.getElementById('pass');
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const r = await fetch('index.json', { cache: 'no-store' }); if (!r.ok) { out.textContent = 'Not published yet.'; return; }
+  const idx = await r.json();
+  async function keyFrom(phrase) {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(phrase), 'PBKDF2', false, ['deriveKey']);
+    return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(idx.salt), iterations: idx.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  }
+  const open = (key, bytes) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.slice(0, 12) }, key, bytes.slice(12));
+  async function unlock(phrase) { const key = await keyFrom(phrase); return [key, JSON.parse(new TextDecoder().decode(await open(key, b64(idx.meta))))]; }
+  let got = null, saved = ''; try { saved = localStorage.getItem('checkin-pass') || ''; } catch (e) {}
+  if (saved) { try { got = await unlock(saved); } catch (e) {} }
+  if (!got) {
+    out.textContent = ''; form.style.display = 'flex';
+    got = await new Promise(done => { form.onsubmit = async ev => { ev.preventDefault();
+      try { const g = await unlock(pass.value.trim()); try { localStorage.setItem('checkin-pass', pass.value.trim()); } catch (e) {} form.style.display = 'none'; done(g); }
+      catch (e) { pass.value = ''; pass.placeholder = 'Wrong passphrase, try again'; } }; });
+  }
+  const [key, meta] = got; out.textContent = '';
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+  const names = Object.fromEntries(meta.posts.map(p => [p.name, p.game]));
+  const top = el('div', 'box'); top.append(el('b', '', 'Post these first'));
+  for (const [n, why] of meta.first) { const d = el('div'); const a = el('a', '', names[n]); a.href = '#' + n; d.append(a, ': ' + why); top.append(d); }
+  out.append(top);
+  function words(label, text) {
+    const d = el('div', 'box'); d.append(el('div', 'label', label), el('div', '', text));
+    const b = el('button', 'small', 'Copy'); b.onclick = async () => { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1500); };
+    d.append(b); return d;
+  }
+  const jobs = new Map();
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { seen.unobserve(e.target); jobs.get(e.target)(); } }), { rootMargin: '900px' });
+  meta.posts.forEach((p, i) => {
+    const h = el('h2', '', (i + 1) + '. ' + p.game); h.id = p.name;
+    const v = el('video'); v.controls = true; v.playsInline = true; v.poster = 'data:image/jpeg;base64,' + p.poster;
+    const save = el('button', 'wide', 'Loading…'); save.disabled = true;
+    jobs.set(v, async () => {
+      try {
+        const bytes = new Uint8Array(await (await fetch(p.file)).arrayBuffer());
+        const file = new File([await open(key, bytes)], 'one-more-' + p.name + '.mp4', { type: 'video/mp4' });
+        v.src = URL.createObjectURL(file); save.disabled = false; save.textContent = 'Save video';
+        save.onclick = async () => {
+          if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); } catch (e) {} }
+          else { const a = el('a'); a.href = v.src; a.download = file.name; a.click(); }
+        };
+      } catch (e) { save.textContent = 'Did not load. Reload the page.'; }
+    });
+    out.append(h, v, save, words('YouTube title', p.youtube), words('TikTok caption', p.tiktok)); seen.observe(v);
+  });
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
+})();
+</script>
+</body>
+</html>
