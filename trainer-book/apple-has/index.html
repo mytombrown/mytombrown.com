@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=robots content='noindex,nofollow'><meta name=viewport content='width=device-width,initial-scale=1'><title>Trainer Booking 1.0 — what Apple has</title><style>body{font:18px/1.5 -apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:18px;color:#111;background:#fafafa}h1{font-size:26px;margin:.2em 0}h2{font-size:21px;margin-top:1.6em;border-top:2px solid #ddd;padding-top:.7em}pre{white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;font:16px/1.45 ui-monospace,Menlo,monospace}.bad{background:#ffe9e9;border:2px solid #c22;border-radius:10px;padding:10px 14px}.ok{background:#e8f7ea;border:2px solid #2a8;border-radius:10px;padding:10px 14px}img{max-width:46%;border:1px solid #ccc;border-radius:10px;margin:4px}.fp{font:700 20px ui-monospace,Menlo,monospace}li{margin:.3em 0}small{color:#555}</style></head><body><h1>Trainer Booking 1.0 (19)</h1><p><b>Pulled from Apple 12/28 9:34 AM CT.</b> This is Apple's copy, not our files.<br>Fingerprint: <span class=fp>a1077dfe2682df6c</span></p><div class=ok><b>No problems found by the checks.</b> Read it anyway — a machine cannot judge a picture.</div><ul><li><b>State at Apple:</b> READY_FOR_REVIEW</li><li><b>Build:</b> 19</li><li><b>Release:</b> MANUAL</li><li><b>App price:</b> 0.0</li></ul><h2>Review notes</h2><pre>No sign-in or password, so no demo account is needed.
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=robots content='noindex,nofollow'><meta name=viewport content='width=device-width,initial-scale=1'><title>Trainer Booking 1.0.1 — what Apple has</title><style>body{font:18px/1.5 -apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:18px;color:#111;background:#fafafa}h1{font-size:26px;margin:.2em 0}h2{font-size:21px;margin-top:1.6em;border-top:2px solid #ddd;padding-top:.7em}pre{white-space:pre-wrap;background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;font:16px/1.45 ui-monospace,Menlo,monospace}.bad{background:#ffe9e9;border:2px solid #c22;border-radius:10px;padding:10px 14px}.ok{background:#e8f7ea;border:2px solid #2a8;border-radius:10px;padding:10px 14px}img{max-width:46%;border:1px solid #ccc;border-radius:10px;margin:4px}.fp{font:700 20px ui-monospace,Menlo,monospace}li{margin:.3em 0}small{color:#555}</style></head><body><h1>Trainer Booking 1.0.1 (22)</h1><p><b>Pulled from Apple 12/31 7:15 AM CT.</b> This is Apple's copy, not our files.<br>Fingerprint: <span class=fp>c0e3e9ccff715d2e</span></p><div class=ok><b>No problems found by the checks.</b> Read it anyway — a machine cannot judge a picture.</div><ul><li><b>State at Apple:</b> PREPARE_FOR_SUBMISSION</li><li><b>Build:</b> 22</li><li><b>Release:</b> MANUAL</li><li><b>App price:</b> 0.0</li></ul><h2>Review notes</h2><pre>No sign-in or password, so no demo account is needed.
 
 Fastest look at the screens: on the first screen tap &quot;Try it with sample data&quot;. It loads a made-up academy with sessions, bookings, requests and reports, on this phone only. Tap Exit to leave it.
 
@@ -7,6 +7,13 @@ To try it for real:
 2. Subscriptions: My Code tab &gt; Your plan. It shows three options: Free trial, Monthly and Yearly. The free trial starts when the trainer account is made: 60 days, inside the app, no purchase and no card, and booking is open. With 7 days left the app alerts the trainer. Monthly ($9.99) and Yearly ($99.99) are auto-renewing subscriptions with no introductory offer, billed the day the trainer picks one. Only trainers pay; parents are free. Terms of Use (Apple&#x27;s standard EULA) and the Privacy Policy are linked on that screen and in the description.
 On Apple&#x27;s test store (App Review and TestFlight) the app never closes booking and never opens the plan screen by itself, so testers are not made to buy. Open it from My Code &gt; Your plan; both subscriptions can be bought there. In the App Store version it also opens once when the account is made, and booking closes when the trial ends without a plan.
 3. On a second device, tap &quot;I&#x27;m booking for an athlete&quot; and type the trainer&#x27;s code from the My Code tab. Book a time. The trainer gets a notification.
+
+New in 1.0.1:
+- A trainer can add an athlete by hand: Bookings tab, on a session, Add an athlete. The name is enough. Phone and email are optional and only that trainer sees them.
+- A parent can paste the trainer&#x27;s code. The app reads the clipboard only when the person taps Apple&#x27;s Paste button.
+- Scanning a trainer&#x27;s code with the iPhone camera opens the app on that trainer (a universal link). Without the app it opens a web page with the code and the App Store link.
+- A parent can remove a trainer: on the trainer&#x27;s page, or in the menu beside the trainer on Home. It asks first and cancels the session bookings ahead. A 1-on-1 or event the trainer already accepted stays on, and the question says so.
+- Our server counts use as totals (in the App Privacy answers and the privacy policy). There is no analytics code in the app.
 
 Delete the account: trainer: My Code tab &gt; Delete my account. Parent: the person button at the top left of Home &gt; Delete my account. It deletes the account and its data from our server right away.
 
@@ -27,13 +34,14 @@ FOR TRAINERS
 • Set a group size. A full group shows Full.
 • Pick real addresses from Maps. Your recent venues are one tap away.
 • Show a price if you like.
+• Add an athlete yourself: a walk-in, or a family without the app.
 • Camps, clinics and tryouts take a request. You approve or decline.
 • Parents can ask for a 1-on-1. You pick the time and place.
 • A notice on your phone for every booking, cancel and request.
 • Reports by day, week or month. Mark who came. Export a spreadsheet.
 
 FOR PARENTS
-• Scan your trainer&#x27;s code, or type it.
+• Scan your trainer&#x27;s code, paste it or type it.
 • See the schedule and book a spot for each athlete.
 • Request a spot at a camp or a 1-on-1.
 • Cancel and the spot opens for someone else.
@@ -50,9 +58,20 @@ SIMPLE
 
 TERMS AND PRIVACY
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Privacy Policy: https://legal.mytombrown.com/trainer-booking/privacy/</pre><h2>Keywords</h2><pre>sports,tracker,basketball,volleyball,soccer,baseball,football,hockey,lessons,clinic,class,schedule</pre><ul><li><b>Support link:</b> https://help.mytombrown.com/trainerbooking/</li><li><b>Marketing link:</b> https://mytombrown.com/trainer-book/</li><li><b>What's New:</b> none</li></ul><h2>Purchases in this submission</h2><h3>Trainer Booking Pro Monthly — 9.99</h3><ul><li><b>Id:</b> com.mytombrown.trainerbook.pro.monthly</li><li><b>Type:</b> SUBSCRIPTION ONE_MONTH (Trainer Booking Pro)</li><li><b>State at Apple:</b> READY_TO_SUBMIT</li><li><b>Store text (en-US):</b> Trainer Booking Pro Monthly — Take bookings from parents. Parents are free.</li></ul><b>Note to the reviewer:</b><pre>Trainers pay; parents never do. Every trainer gets a 60-day free trial inside the app: it starts with the trainer account, no purchase, no card. This subscription has no introductory offer; it is billed the day the trainer picks it. Subscribe from My Code &gt; Your plan after creating a trainer account.</pre><b>Review screenshot Apple holds:</b><br><img src='iap-monthly.png' style='max-width:70%'><h3>Trainer Booking Pro Yearly — 99.99</h3><ul><li><b>Id:</b> com.mytombrown.trainerbook.pro.yearly</li><li><b>Type:</b> SUBSCRIPTION ONE_YEAR (Trainer Booking Pro)</li><li><b>State at Apple:</b> READY_TO_SUBMIT</li><li><b>Store text (en-US):</b> Trainer Booking Pro Yearly — Take bookings from parents. Parents are free.</li></ul><b>Note to the reviewer:</b><pre>Trainers pay; parents never do. Every trainer gets a 60-day free trial inside the app: it starts with the trainer account, no purchase, no card. This subscription has no introductory offer; it is billed the day the trainer picks it. Subscribe from My Code &gt; Your plan after creating a trainer account.</pre><b>Review screenshot Apple holds:</b><br><img src='iap-yearly.png' style='max-width:70%'><h2>Screenshots Apple holds</h2><h3>en-US/APP_IPHONE_DUO — 10</h3><img src='https://is1-ssl.mzstatic.com/image/thumb/y3ZBoVu0lzkFs4oA58rsOQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/td1cQNgwrcfS_SGySovoGA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/GSMtU8VGiaHyepomihlWwg/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/9-VxtOnBmjoFXqHuiVKvmw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/20MttRzPNunpMI1_TVdSJw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/fAH8ruMpciWisAxdfhb2sg/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/TMBR8sr8rBYKv07BwsmWfA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/U-C3ANIH3GGRBkhRM77rGA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/GQ2YIz6qVyUTFmUT8jRIRw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/3U4xfeBpwuTtUf75a-DdKw/400x900bb.png' style='max-width:30%'><h3>en-US/APP_IPHONE_67 — 8</h3><img src='https://is1-ssl.mzstatic.com/image/thumb/mB5wTPIpqhNzQs8qJ9VSNQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/vXdUNKQY5bLOop-vn3g1Ug/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/OYLjZjORmE8O3JvJtJA8RQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/7xldOat9YKbHSCDxRh3ufw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/zkern68Mw77WJf-Zl24NNQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/VmSOSR9vLFcveJWDJnpiBA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/Lrxrqk5Qt2mLH6BSgYYYxw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/KYulDwNX9txptjilgiKGYg/400x900bb.png' style='max-width:30%'><h2>Preview videos Apple holds</h2><ul><li><b>en-US/IPHONE_67:</b> iphone-1.mp4</li></ul><h2>Game Center</h2><ul><li>Achievement records at Apple: 0</li></ul><h2>Live pages</h2><h3>https://help.mytombrown.com/trainerbooking/</h3><pre>width=device-width, initial-scale=1
+Privacy Policy: https://legal.mytombrown.com/trainer-booking/privacy/</pre><h2>Keywords</h2><pre>sports,tracker,basketball,volleyball,soccer,baseball,football,hockey,lessons,clinic,class,schedule</pre><ul><li><b>Support link:</b> https://help.mytombrown.com/trainerbooking/</li><li><b>Marketing link:</b> https://mytombrown.com/trainer-book/</li><li><b>What's New:</b> Trainers
+• Add an athlete yourself: a walk-in, or a family without the app. Pick someone you&#x27;ve had before or type a name, for one day or every week.
+
+Parents and athletes
+• New to the app? Copy your trainer&#x27;s code, get the app and tap Paste. No second scan.
+• Already have the app? Scan your trainer&#x27;s code and it opens right to them.
+• Remove a trainer from their page or the menu beside their name. It asks first and tells you what will be cancelled.
+
+Also
+• A code that doesn&#x27;t match a trainer now tells you.
+• Small text is easier to read.</li></ul><h2>Purchases in this submission</h2><h3>Trainer Booking Pro Monthly — 9.99</h3><ul><li><b>Id:</b> com.mytombrown.trainerbook.pro.monthly</li><li><b>Type:</b> SUBSCRIPTION ONE_MONTH (Trainer Booking Pro)</li><li><b>State at Apple:</b> APPROVED</li><li><b>Store text (en-US):</b> Trainer Booking Pro Monthly — Take bookings from parents. Parents are free.</li></ul><b>Note to the reviewer:</b><pre>Trainers pay; parents never do. Every trainer gets a 60-day free trial inside the app: it starts with the trainer account, no purchase, no card. This subscription has no introductory offer; it is billed the day the trainer picks it. Subscribe from My Code &gt; Your plan after creating a trainer account.</pre><b>Review screenshot Apple holds:</b><br><img src='iap-monthly.png' style='max-width:70%'><h3>Trainer Booking Pro Yearly — 99.99</h3><ul><li><b>Id:</b> com.mytombrown.trainerbook.pro.yearly</li><li><b>Type:</b> SUBSCRIPTION ONE_YEAR (Trainer Booking Pro)</li><li><b>State at Apple:</b> APPROVED</li><li><b>Store text (en-US):</b> Trainer Booking Pro Yearly — Take bookings from parents. Parents are free.</li></ul><b>Note to the reviewer:</b><pre>Trainers pay; parents never do. Every trainer gets a 60-day free trial inside the app: it starts with the trainer account, no purchase, no card. This subscription has no introductory offer; it is billed the day the trainer picks it. Subscribe from My Code &gt; Your plan after creating a trainer account.</pre><b>Review screenshot Apple holds:</b><br><img src='iap-yearly.png' style='max-width:70%'><h2>Screenshots Apple holds</h2><h3>en-US/APP_IPHONE_67 — 8</h3><img src='https://is1-ssl.mzstatic.com/image/thumb/mB5wTPIpqhNzQs8qJ9VSNQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/vXdUNKQY5bLOop-vn3g1Ug/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/OYLjZjORmE8O3JvJtJA8RQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/7xldOat9YKbHSCDxRh3ufw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/zkern68Mw77WJf-Zl24NNQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/VmSOSR9vLFcveJWDJnpiBA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/Lrxrqk5Qt2mLH6BSgYYYxw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/KYulDwNX9txptjilgiKGYg/400x900bb.png' style='max-width:30%'><h3>en-US/APP_IPHONE_DUO — 10</h3><img src='https://is1-ssl.mzstatic.com/image/thumb/y3ZBoVu0lzkFs4oA58rsOQ/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/td1cQNgwrcfS_SGySovoGA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/GSMtU8VGiaHyepomihlWwg/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/9-VxtOnBmjoFXqHuiVKvmw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/20MttRzPNunpMI1_TVdSJw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/fAH8ruMpciWisAxdfhb2sg/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/TMBR8sr8rBYKv07BwsmWfA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/U-C3ANIH3GGRBkhRM77rGA/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/GQ2YIz6qVyUTFmUT8jRIRw/400x900bb.png' style='max-width:30%'><img src='https://is1-ssl.mzstatic.com/image/thumb/3U4xfeBpwuTtUf75a-DdKw/400x900bb.png' style='max-width:30%'><h2>Preview videos Apple holds</h2><ul><li><b>en-US/IPHONE_67:</b> iphone-1.mp4</li></ul><h2>Game Center</h2><ul><li>Achievement records at Apple: 0</li></ul><h2>Live pages</h2><h3>https://help.mytombrown.com/trainerbooking/</h3><pre>width=device-width, initial-scale=1
 Trainer Booking Help — set up, share your code, book
 Help for Trainer Booking: set up as a trainer with short videos, share your code, put your schedule on your website, and book as a parent.
+app-id=6838773327
 #0b1226
 Trainer Booking
 What it does
@@ -61,6 +80,7 @@ All apps
 Help and setup
 Set up Trainer Booking.
 Trainers: a few short steps, most with a video. Parents: scan the code and book. On your home screen the app is called Trainer Book.
+Get it on the App Store
 Trainer setup
 Videos
 Parents
@@ -72,12 +92,14 @@ Troubleshooting
 Your account
 Contact
 Trainer setup
-Five steps and parents can book you.
+Six steps and parents can book you.
+Get the app. Trainer Booking is on the App Store , free to download.
 Make your account. Tap I&#x27;m a trainer, type your name, then Create my account. No password.
 Allow notifications. You get an alert for every booking, cancel and request.
 Add a session. Schedule tab, Add a session. Pick group or private, the days, times, ages and place.
 Share your code. My Code tab. Parents scan it, or tap Send my code to text it.
 Check them in. Bookings tab. Tap Here or No-show for each athlete.
+A walk-in, or a family without the app? On a session in Bookings, tap Add an athlete and type a name. Coming in the next update, 1.0.1.
 Just looking? Tap Try it with sample data on the first screen. It loads a made-up academy on your phone only. Tap Exit to leave it.
 Every trainer feature, in detail
 Watch a step
@@ -91,14 +113,17 @@ Send parents your code
 Check athletes in
 Answer requests
 Reports and export
+Add an athlete yourself Coming in the next update, 1.0.1.
 All the steps, written out with their videos
 Parents: book a session
-Add your trainer. Tap I&#x27;m booking for an athlete, then Add a trainer. Scan their code or type it.
+Get the app. Scan your trainer&#x27;s code with your camera. Tap Copy code, then Get it on the App Store. No code yet? Get the app here . Always free for parents.
+Add your trainer. Tap I&#x27;m booking for an athlete, then Add a trainer. Paste the code, scan it or type it.
 Add your athletes. Just a name. No age needed.
 Tap Book a Session. Pick a time and who&#x27;s training, then Book it.
 Full means every spot is taken.
 Camps and 1-on-1s: send a request. The trainer approves it.
 Change of plans? My bookings, then Cancel booking.
+Done with a trainer? Open their page, then Remove trainer. Coming in the next update, 1.0.1.
 Other families stay private. Their spots show as taken, with no name.
 Parents never pay for the app.
 Everything for parents, in detail
@@ -147,6 +172,7 @@ All apps
 © 2026 Thomas M Brown.</pre><h3>https://mytombrown.com/trainer-book/</h3><pre>width=device-width, initial-scale=1
 Trainer Booking — your training schedule, booked by parents
 Trainer Booking for iPhone: trainers set a schedule, parents scan a code and book a spot. Groups, private lessons, camps, 1-on-1 requests, attendance and reports.
+app-id=6838773327
 website
 https://mytombrown.com/trainer-book/
 mytombrown.com
@@ -163,7 +189,6 @@ Help
 For trainers and the families they train
 Your schedule, booked by parents.
 Set your training times once. Parents scan your code, see what&#x27;s open and book a spot. You get an alert for every booking.
-Coming soon to iPhone
 See how it works
 Parents never pay for the app
 No ads
@@ -183,6 +208,13 @@ Camps, clinics, tryouts
 Add a special event. Families request a spot and you approve who&#x27;s in.
 Attendance and reports
 Mark Here or No-show. See your day, week or month, and export a spreadsheet.
+Add an athlete yourself.
+For a walk-in, or a family without the app.
+Just type a name. Or pick an athlete you&#x27;ve had before.
+One day or every week. Flip one switch on a repeating session.
+It takes a real spot. Parents see it as taken, with no name.
+Check them in like anyone. Swipe to take them off.
+Coming in the next update, 1.0.1.
 See it.
 Real screens from the app, with a made-up academy.
 Bookings Who&#x27;s coming, session by session.
@@ -235,30 +267,34 @@ What happens when my 60 days end? The app tells you a week ahead. Without a plan
 Who can see my schedule? People with your code. There is no public list of trainers. Your website schedule is off until you turn it on.
 Can I delete my account? Yes, in the app: My Code, then Delete my account. Your data comes off our server right away.
 See the full help
+App Store
 Help
 Privacy
 Terms
 Support
 All apps
 Support: appstoresupportwithasmile@icloud.com</pre><h3>https://legal.mytombrown.com/trainer-booking/privacy/</h3><pre>width=device-width, initial-scale=1
-Trainer Booking privacy policy. Schedules and bookings are stored on the Trainer Booking server so trainers and families can see them. No ads, no tracking, no analytics.
+Trainer Booking privacy policy. Schedules and bookings are stored on the Trainer Booking server so trainers and families can see them. No ads, no tracking. Use is counted as totals only.
 Privacy Policy | Trainer Booking
 Trainer Booking
 Privacy
 Privacy policy
 Trainer Booking — Privacy Policy
-Effective December 24, 2026. Applies to the Trainer Booking app for iPhone ( com.mytombrown.trainerbook ) and the Trainer Booking parent app for Android, by Tom Brown.
+Effective December 31, 2026. Applies to the Trainer Booking app for iPhone ( com.mytombrown.trainerbook ) and the Trainer Booking parent app for Android, by Tom Brown.
 The short version
 Schedules and bookings are kept on our server (trainerbook-api.mytombrown.com), so a trainer and their families can see them on iPhone and Android.
 A booking is shared with the trainer you book. The names and contact details you type go to that trainer, nobody else.
-No sign-in or password, no ads, no tracking, no analytics. Trainers pay through Apple; we never see card details.
+No sign-in or password, no ads, no tracking across other apps or websites. Trainers pay through Apple; we never see card details.
+We count how much the app is used, as totals. How many accounts are new, how many were used today or this week, how many trainers and bookings. The totals hold no names and go to nobody else.
 What the app stores, and where
 What Where Who can see it
 Trainer&#x27;s name, phone, email, sessions, events, venues, prices, schedule Our server, under the trainer&#x27;s code Anyone who has the trainer&#x27;s code
 Bookings: athlete&#x27;s name, the session, place, time and price, and the parent&#x27;s name, phone and email Our server, under the trainer&#x27;s code The trainer, and the family that booked
+Athletes a trainer adds by hand (version 1.0.1 and later): the athlete&#x27;s name, the session, and the parent&#x27;s name, phone and email if the trainer types them Our server, under the trainer&#x27;s code Only that trainer. Families see a spot is taken, with no name
 Event and 1-on-1 requests: athlete&#x27;s name, parent&#x27;s name, phone, email, message Our server, under the trainer&#x27;s code The trainer the request is sent to
 Trainer&#x27;s plan: free trial start date, which plan (free trial, monthly or yearly), paid-until date Our server, with the trainer&#x27;s record The trainer; the app uses it to open or close booking
 A random ID, which is your account: your records are saved under it. And a push token, so alerts reach the right phone Our server Only us
+When your account was made and when it last reached our server. We use these to count how many people use the app Our server, under your random ID Only us
 Feature requests and issue reports you send from the app: your words, a screenshot or recording if you add one, whether you are a trainer or a parent, iPhone or Android, and the app version Our server, under your random ID, and our own computers while we work on it Only us, never the trainer
 A record of each alert sent (its text, when, whether it arrived) Our server Only us, to fix alerts that fail
 iPhone and iPad: your sign-in to our server, your name, phone and email, your athletes&#x27; names, your trainer code or the trainers you follow, and bookings you cancelled or removed from History This device, and your iCloud Keychain, so your other devices on the same Apple Account open with the same account Only you. Apple encrypts it; we cannot read it there
@@ -289,15 +325,7 @@ The alert text (for example the athlete&#x27;s name and the session) is passed t
 Maps
 Searching for a venue address uses Apple Maps. The text you search is sent to Apple to find the place.
 What the app does NOT do
-No third-party tracking code. No advertising, analytics or crash-reporting SDKs.
-No payments between parents and trainers. Prices are shown only; any payment happens between you and the trainer.
-No selling or sharing of data with anyone, beyond the delivery services named above.
-Children
-The app is used by trainers and parents. A parent enters the athlete&#x27;s name to book; that is shared only with the trainer they book. The app does not ask for an athlete&#x27;s age.
-Your choices
-Cancel a booking in the app; it is deleted from our server.
-Camera and notifications: turn them off any time in Settings.
-Delete your account in the iPhone app (version 1.0 and later). Trainers: My Code, then Delete my account. Parents: </pre><h3>https://help.mytombrown.com/trainerbooking/getting-started/</h3><pre>width=device-width, initial-scale=1, viewport-fit=cover
+No third-party tracking code. No advertising, analytics or crash-reporting SDKs</pre><h3>https://help.mytombrown.com/trainerbooking/getting-started/</h3><pre>width=device-width, initial-scale=1, viewport-fit=cover
 How do I get started as a trainer? — Trainer Booking Help
 Tap I&#x27;m a trainer and set up your account. Add sessions on the Schedule tab. Show parents your code on My Code.
 Skip to content
@@ -315,6 +343,7 @@ Trainers list sessions. Parents book them.
 Parents scan your code to see your schedule.
 No payments between you and parents. Prices are shown only. Payment happens outside the app.
 Set up
+Get the app: Trainer Booking on the App Store . On your home screen it is called Trainer Book .
 Tap I’m a trainer.
 Fill in Set up your account. Your name is what parents see.
 Tap Create my account.
@@ -335,6 +364,15 @@ Booking alerts on this phone turns on a notice for each booking, cancel and requ
 Bookings and reports
 Bookings lists who is coming to each session.
 Reports shows day, week or month. Export makes a spreadsheet file.
+Add an athlete yourself
+Coming in the next update, 1.0.1.
+For a walk-in, or a family without the app.
+Bookings: on the session, tap Add an athlete .
+Type a name, or pick one under Athletes you’ve had . Parent details are optional.
+Repeating session? Turn on the weekly switch, like Every Wednesday . It adds them for up to 26 weeks.
+Tap Add. They take a real spot. Parents see it as taken, with no name.
+Take them off: swipe left on the athlete, then Take off . The spot opens back up. No one gets an alert.
+Watch it: the add an athlete video .
 Add to your calendar
 Tap the calendar button to put it on your phone’s calendar.
 Bookings: on any session or 1-on-1 someone booked.
@@ -399,7 +437,7 @@ Help
 Privacy policy
 appstoresupportwithasmile@icloud.com</pre><h3>https://help.mytombrown.com/trainerbooking/parents/</h3><pre>width=device-width, initial-scale=1, viewport-fit=cover
 How do I book a session? — Trainer Booking Help
-Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it.
+Tap Add a trainer, then paste or scan their code. Tap Book a Session, pick a time and athlete, then Book it.
 Skip to content
 Trainer Booking Help
 All apps
@@ -409,11 +447,26 @@ Trainer Booking Help
 Getting Started
 How do I book a session?
 Quick answer
-Tap Add a trainer and scan their code. Tap Book a Session, pick a time and athlete, then Book it.
+Tap Add a trainer, then paste or scan their code. Tap Book a Session, pick a time and athlete, then Book it.
+Get the app
+Scan your trainer’s code with your iPhone’s camera. A page opens.
+Tap Copy code.
+Tap Get it on the App Store. Always free for parents.
+No code yet? Go to Trainer Booking on the App Store .
 Add your trainer
+Open the app. New here? Tap I’m booking for an athlete .
 Tap Add a trainer.
-Point your camera at the trainer’s code, or type it.
+Paste the code in the box. Or point your camera at the trainer’s code, or type it.
 Tap See schedule.
+Coming in the next update, 1.0.1: a Paste button on the first screen and in Add a trainer. With the app installed, scanning the code opens the app on that trainer.
+Remove a trainer
+Coming in the next update, 1.0.1, on iPhone and iPad.
+Open the trainer’s page → Remove trainer. Or tap the ••• button beside the trainer on Home.
+It asks first. Your upcoming bookings are cancelled and the trainer is told.
+A 1-on-1 or event the trainer approved stays on. If you can’t come, tell the trainer.
+Past sessions stay in History.
+Want them back? Scan or paste the code again.
+Remove trainer, on the trainer&#x27;s page
 On an Android phone
 The Android app is in beta. To book without it, contact your trainer directly.
 Join the tester group: groups.google.com/g/trainerbook-testers .
